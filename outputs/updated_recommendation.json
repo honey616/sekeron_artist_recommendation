@@ -1,0 +1,134 @@
+[
+  {
+    "brief_id": "01_cafe_music_whatsapp",
+    "category": "musicians",
+    "recommendations": [
+      {
+        "artist_id": "M04_KillRush",
+        "category": "musicians",
+        "score": 9,
+        "reasons": [
+          "category match",
+          "profile claims match: acoustic, band, live",
+          "media inspected (0 images, 5 videos)"
+        ],
+        "evidence_status": "media_inspected"
+      },
+      {
+        "artist_id": "M01_Meera_Arjun",
+        "category": "musicians",
+        "score": 7,
+        "reasons": [
+          "category match",
+          "profile claims match: acoustic",
+          "media inspected (0 images, 4 videos)"
+        ],
+        "evidence_status": "media_inspected"
+      }
+    ],
+    "recommendation_count": 2,
+    "decision_note": "Recommendations combine category fit, profile claims, and observable media signals. Profile claims are not treated as proof. Media observations are limited to measurable visual properties."
+  },
+  {
+    "brief_id": "02_skincare_photography_chat",
+    "category": "photographers",
+    "recommendations": [
+      {
+        "artist_id": "P02_Kabir_Mehta",
+        "category": "photographers",
+        "score": 12,
+        "reasons": [
+          "category match",
+          "profile claims match: product",
+          "media inspected (10 images, 0 videos)",
+          "portrait/vertical media observed",
+          "square/near-square media observed",
+          "balanced lighting observed",
+          "balanced visual presentation observed"
+        ],
+        "evidence_status": "media_inspected"
+      },
+      {
+        "artist_id": "PO5_Frames",
+        "category": "photographers",
+        "score": 11,
+        "reasons": [
+          "category match",
+          "profile claims match: product",
+          "media inspected (8 images, 0 videos)",
+          "portrait/vertical media observed",
+          "balanced lighting observed",
+          "balanced visual presentation observed"
+        ],
+        "evidence_status": "media_inspected"
+      }
+    ],
+    "recommendation_count": 2,
+    "decision_note": "Recommendations combine category fit, profile claims, and observable media signals. Profile claims are not treated as proof. Media observations are limited to measurable visual properties."
+  },
+  {
+    "brief_id": "03_vertical_video_email",
+    "category": "video_editors",
+    "recommendations": [
+      {
+        "artist_id": "V01_Nisha_Kapoor",
+        "category": "video_editors",
+        "score": 10,
+        "reasons": [
+          "category match",
+          "profile claims match: cut, edit, event, reel, short",
+          "media inspected (0 images, 7 videos)",
+          "media available for event-related work"
+        ],
+        "evidence_status": "media_inspected"
+      },
+      {
+        "artist_id": "VO4_Shivam_media",
+        "category": "video_editors",
+        "score": 10,
+        "reasons": [
+          "category match",
+          "profile claims match: edit",
+          "media inspected (5 images, 4 videos)",
+          "portrait/vertical media observed",
+          "media available for event-related work"
+        ],
+        "evidence_status": "media_inspected"
+      }
+    ],
+    "recommendation_count": 2,
+    "decision_note": "Recommendations combine category fit, profile claims, and observable media signals. Profile claims are not treated as proof. Media observations are limited to measurable visual properties."
+  },
+  {
+    "brief_id": "04_leadership_event_photos",
+    "category": "photographers",
+    "recommendations": [
+      {
+        "artist_id": "P01_Aanya_Rao",
+        "category": "photographers",
+        "score": 10,
+        "reasons": [
+          "category match",
+          "profile claims match: event, team",
+          "media inspected (9 images, 0 videos)",
+          "media available for event-related work"
+        ],
+        "evidence_status": "media_inspected"
+      },
+      {
+        "artist_id": "PO4_Drift",
+        "category": "photographers",
+        "score": 8,
+        "reasons": [
+          "category match",
+          "profile claims match: event",
+          "media inspected (4 images, 0 videos)",
+          "media available for event-related work"
+        ],
+        "evidence_status": "media_inspected"
+      }
+    ],
+    "recommendation_count": 2,
+    "decision_note": "Recommendations combine category fit, profile claims, and observable media signals. Profile claims are not treated as proof. Media observations are limited to measurable visual properties."
+  }
+]

@@ -1,0 +1,4875 @@
+{
+  "artists": [
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "category": "photographers",
+      "media_analysed": 9,
+      "valid_images": 9,
+      "valid_videos": 0,
+      "observable_visual_signals": {
+        "orientations": {
+          "portrait": 9
+        },
+        "lighting": {
+          "dark": 9
+        },
+        "color_levels": {
+          "muted": 6,
+          "moderate": 2,
+          "vibrant": 1
+        }
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "category": "photographers",
+      "media_analysed": 10,
+      "valid_images": 10,
+      "valid_videos": 0,
+      "observable_visual_signals": {
+        "orientations": {
+          "portrait": 8,
+          "square_or_near_square": 2
+        },
+        "lighting": {
+          "balanced": 6,
+          "bright": 2,
+          "dark": 2
+        },
+        "color_levels": {
+          "muted": 3,
+          "vibrant": 3,
+          "moderate": 4
+        }
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "category": "photographers",
+      "media_analysed": 21,
+      "valid_images": 21,
+      "valid_videos": 0,
+      "observable_visual_signals": {
+        "orientations": {
+          "square_or_near_square": 5,
+          "portrait": 15,
+          "landscape": 1
+        },
+        "lighting": {
+          "balanced": 14,
+          "dark": 7
+        },
+        "color_levels": {
+          "moderate": 6,
+          "muted": 15
+        }
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "PO4_Drift",
+      "category": "photographers",
+      "media_analysed": 4,
+      "valid_images": 4,
+      "valid_videos": 0,
+      "observable_visual_signals": {
+        "orientations": {
+          "portrait": 1,
+          "landscape": 1,
+          "square_or_near_square": 2
+        },
+        "lighting": {
+          "balanced": 4
+        },
+        "color_levels": {
+          "muted": 3,
+          "moderate": 1
+        }
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "category": "photographers",
+      "media_analysed": 8,
+      "valid_images": 8,
+      "valid_videos": 0,
+      "observable_visual_signals": {
+        "orientations": {
+          "landscape": 5,
+          "portrait": 3
+        },
+        "lighting": {
+          "balanced": 8
+        },
+        "color_levels": {
+          "moderate": 6,
+          "vibrant": 1,
+          "muted": 1
+        }
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "M01_Meera_Arjun",
+      "category": "musicians",
+      "media_analysed": 6,
+      "valid_images": 0,
+      "valid_videos": 4,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "M02_Neon_Junction",
+      "category": "musicians",
+      "media_analysed": 4,
+      "valid_images": 0,
+      "valid_videos": 0,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "M03_Raghav_Sen",
+      "category": "musicians",
+      "media_analysed": 3,
+      "valid_images": 0,
+      "valid_videos": 0,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "M04_KillRush",
+      "category": "musicians",
+      "media_analysed": 5,
+      "valid_images": 0,
+      "valid_videos": 5,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "category": "musicians",
+      "media_analysed": 7,
+      "valid_images": 0,
+      "valid_videos": 7,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "category": "video_editors",
+      "media_analysed": 7,
+      "valid_images": 0,
+      "valid_videos": 7,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "category": "video_editors",
+      "media_analysed": 7,
+      "valid_images": 0,
+      "valid_videos": 7,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "category": "video_editors",
+      "media_analysed": 12,
+      "valid_images": 0,
+      "valid_videos": 12,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "category": "video_editors",
+      "media_analysed": 9,
+      "valid_images": 5,
+      "valid_videos": 4,
+      "observable_visual_signals": {
+        "orientations": {
+          "portrait": 4,
+          "landscape": 1
+        },
+        "lighting": {
+          "dark": 5
+        },
+        "color_levels": {
+          "moderate": 5
+        }
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "category": "video_editors",
+      "media_analysed": 8,
+      "valid_images": 0,
+      "valid_videos": 8,
+      "observable_visual_signals": {
+        "orientations": {},
+        "lighting": {},
+        "color_levels": {}
+      },
+      "evidence_status": "media_inspected",
+      "confidence_note": "Signals are derived from supplied media samples. They are observable visual properties and should not be interpreted as claims about personality, reliability, popularity, or professionalism."
+    }
+  ],
+  "media_analysis": [
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\587772091_18388610977181645_5390859402103325237_n.jpg",
+      "name": "587772091_18388610977181645_5390859402103325237_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1080,
+        "height": 1440,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.299,
+        "contrast": 0.286,
+        "saturation": 0.109,
+        "lighting": "dark",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\588248682_18388610974181645_2768095694106311115_n.jpg",
+      "name": "588248682_18388610974181645_2768095694106311115_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1080,
+        "height": 1440,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.265,
+        "contrast": 0.243,
+        "saturation": 0.116,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\654876028_18440827159113295_420923875456327857_n.jpg",
+      "name": "654876028_18440827159113295_420923875456327857_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1920,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.288,
+        "contrast": 0.241,
+        "saturation": 0.298,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\655181081_18440827168113295_5764439845250431447_n.jpg",
+      "name": "655181081_18440827168113295_5764439845250431447_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1916,
+        "aspect_ratio": 0.752,
+        "orientation": "portrait",
+        "brightness": 0.231,
+        "contrast": 0.242,
+        "saturation": 0.089,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\655263876_18223863544312302_4251431796425398007_n.jpg",
+      "name": "655263876_18223863544312302_4251431796425398007_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.132,
+        "contrast": 0.181,
+        "saturation": 0.078,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\655871751_18118340938718334_6115286600173335271_n.jpg",
+      "name": "655871751_18118340938718334_6115286600173335271_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1800,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.117,
+        "contrast": 0.147,
+        "saturation": 0.072,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\655967139_18223863535312302_3072422796630024834_n.jpg",
+      "name": "655967139_18223863535312302_3072422796630024834_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 959,
+        "aspect_ratio": 0.751,
+        "orientation": "portrait",
+        "brightness": 0.082,
+        "contrast": 0.143,
+        "saturation": 0.046,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\655967441_18440827258113295_1893808236507166776_n.jpg",
+      "name": "655967441_18440827258113295_1893808236507166776_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.205,
+        "contrast": 0.151,
+        "saturation": 0.464,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "vibrant"
+      }
+    },
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "file": "data\\photographers\\P01_Aanya_Rao\\media\\675457826_18371412484203219_8002499830836553801_n.jpeg",
+      "name": "675457826_18371412484203219_8002499830836553801_n.jpeg",
+      "extension": ".jpeg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 900,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.207,
+        "contrast": 0.187,
+        "saturation": 0.146,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\581888523_18149152837419095_6510529012749050816_n.jpg",
+      "name": "581888523_18149152837419095_6510529012749050816_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1800,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.449,
+        "contrast": 0.344,
+        "saturation": 0.031,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\584395302_18193975549332430_7589282168204267782_n.jpg",
+      "name": "584395302_18193975549332430_7589282168204267782_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.745,
+        "contrast": 0.307,
+        "saturation": 0.035,
+        "lighting": "bright",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\589130604_18193975528332430_8271070466375639613_n.jpg",
+      "name": "589130604_18193975528332430_8271070466375639613_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1920,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.746,
+        "contrast": 0.321,
+        "saturation": 0.033,
+        "lighting": "bright",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\609878058_18084106841154787_5898780034346918704_n.webp",
+      "name": "609878058_18084106841154787_5898780034346918704_n.webp",
+      "extension": ".webp",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.576,
+        "contrast": 0.113,
+        "saturation": 0.857,
+        "lighting": "balanced",
+        "contrast_level": "low",
+        "color_level": "vibrant"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\610850380_18084106811154787_2749123973287611292_n.webp",
+      "name": "610850380_18084106811154787_2749123973287611292_n.webp",
+      "extension": ".webp",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1920,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.538,
+        "contrast": 0.134,
+        "saturation": 0.738,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "vibrant"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\610905695_18084106829154787_7361777869458644219_n.webp",
+      "name": "610905695_18084106829154787_7361777869458644219_n.webp",
+      "extension": ".webp",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1920,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.635,
+        "contrast": 0.101,
+        "saturation": 0.715,
+        "lighting": "balanced",
+        "contrast_level": "low",
+        "color_level": "vibrant"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\613639637_18553028863065157_8205418550002430739_n.jpg",
+      "name": "613639637_18553028863065157_8205418550002430739_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 900,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.324,
+        "contrast": 0.241,
+        "saturation": 0.124,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\639869357_17932048743192375_4392999254381444166_n.jpg",
+      "name": "639869357_17932048743192375_4392999254381444166_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.277,
+        "contrast": 0.188,
+        "saturation": 0.225,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\736198656_17935296702298321_4359188965840404264_n.webp",
+      "name": "736198656_17935296702298321_4359188965840404264_n.webp",
+      "extension": ".webp",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1440,
+        "aspect_ratio": 1.0,
+        "orientation": "square_or_near_square",
+        "brightness": 0.402,
+        "contrast": 0.268,
+        "saturation": 0.262,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "file": "data\\photographers\\P02_Kabir_Mehta\\media\\740611437_17935296723298321_4282121541708096718_n.webp",
+      "name": "740611437_17935296723298321_4282121541708096718_n.webp",
+      "extension": ".webp",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1440,
+        "aspect_ratio": 1.0,
+        "orientation": "square_or_near_square",
+        "brightness": 0.183,
+        "contrast": 0.165,
+        "saturation": 0.2,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\472955981_18135833542377008_469825668246561939_n.jpg",
+      "name": "472955981_18135833542377008_469825668246561939_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1440,
+        "aspect_ratio": 1.0,
+        "orientation": "square_or_near_square",
+        "brightness": 0.393,
+        "contrast": 0.209,
+        "saturation": 0.134,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\474898919_18135833524377008_7619101935522501329_n.jpg",
+      "name": "474898919_18135833524377008_7619101935522501329_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1440,
+        "aspect_ratio": 1.0,
+        "orientation": "square_or_near_square",
+        "brightness": 0.478,
+        "contrast": 0.246,
+        "saturation": 0.072,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\495094082_18480800233070732_5072622893058829221_n.jpg",
+      "name": "495094082_18480800233070732_5072622893058829221_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 900,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.33,
+        "contrast": 0.254,
+        "saturation": 0.18,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\495129960_18480800263070732_1441767438525505640_n.jpg",
+      "name": "495129960_18480800263070732_1441767438525505640_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 900,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.503,
+        "contrast": 0.204,
+        "saturation": 0.2,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\568535953_18048233270659994_1343407068267753818_n.jpg",
+      "name": "568535953_18048233270659994_1343407068267753818_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 405,
+        "aspect_ratio": 1.778,
+        "orientation": "landscape",
+        "brightness": 0.549,
+        "contrast": 0.273,
+        "saturation": 0.082,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\568686047_18048233231659994_3453830850745898476_n.jpg",
+      "name": "568686047_18048233231659994_3453830850745898476_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 900,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.503,
+        "contrast": 0.293,
+        "saturation": 0.067,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\588015115_18384570037150306_6415235776310417168_n.jpg",
+      "name": "588015115_18384570037150306_6415235776310417168_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1080,
+        "height": 1346,
+        "aspect_ratio": 0.802,
+        "orientation": "portrait",
+        "brightness": 0.607,
+        "contrast": 0.216,
+        "saturation": 0.129,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\588875732_18384570010150306_5108195024455140251_n.jpg",
+      "name": "588875732_18384570010150306_5108195024455140251_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1080,
+        "height": 1346,
+        "aspect_ratio": 0.802,
+        "orientation": "portrait",
+        "brightness": 0.523,
+        "contrast": 0.161,
+        "saturation": 0.189,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\591146619_18384570076150306_6294007189183836383_n.jpg",
+      "name": "591146619_18384570076150306_6294007189183836383_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1080,
+        "height": 1346,
+        "aspect_ratio": 0.802,
+        "orientation": "portrait",
+        "brightness": 0.581,
+        "contrast": 0.18,
+        "saturation": 0.187,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\618633014_18053520836690799_1299306511778703052_n.jpg",
+      "name": "618633014_18053520836690799_1299306511778703052_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1024,
+        "height": 1024,
+        "aspect_ratio": 1.0,
+        "orientation": "square_or_near_square",
+        "brightness": 0.168,
+        "contrast": 0.16,
+        "saturation": 0.111,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\619268337_18053520857690799_6505388170890118659_n.jpg",
+      "name": "619268337_18053520857690799_6505388170890118659_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1440,
+        "aspect_ratio": 1.0,
+        "orientation": "square_or_near_square",
+        "brightness": 0.19,
+        "contrast": 0.155,
+        "saturation": 0.072,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\629021163_18423227311136512_2126157066924389219_n.jpg",
+      "name": "629021163_18423227311136512_2126157066924389219_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 900,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.297,
+        "contrast": 0.241,
+        "saturation": 0.024,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\642493804_18423227320136512_5463720996443682399_n.jpg",
+      "name": "642493804_18423227320136512_5463720996443682399_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 960,
+        "height": 1200,
+        "aspect_ratio": 0.8,
+        "orientation": "portrait",
+        "brightness": 0.263,
+        "contrast": 0.251,
+        "saturation": 0.036,
+        "lighting": "dark",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\649227877_18042522989768372_5990373176719744775_n.jpeg",
+      "name": "649227877_18042522989768372_5990373176719744775_n.jpeg",
+      "extension": ".jpeg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1440,
+        "aspect_ratio": 1.0,
+        "orientation": "square_or_near_square",
+        "brightness": 0.543,
+        "contrast": 0.295,
+        "saturation": 0.084,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\650059065_18041748788754101_1209241736054735372_n.jpg",
+      "name": "650059065_18041748788754101_1209241736054735372_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 898,
+        "aspect_ratio": 0.802,
+        "orientation": "portrait",
+        "brightness": 0.357,
+        "contrast": 0.225,
+        "saturation": 0.075,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\650705980_18035810165785669_4607825306108029841_n.jpg",
+      "name": "650705980_18035810165785669_4607825306108029841_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1440,
+        "height": 1795,
+        "aspect_ratio": 0.802,
+        "orientation": "portrait",
+        "brightness": 0.462,
+        "contrast": 0.236,
+        "saturation": 0.116,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\659570145_18344121970246912_2217014772362720485_n.jpg",
+      "name": "659570145_18344121970246912_2217014772362720485_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 898,
+        "aspect_ratio": 0.802,
+        "orientation": "portrait",
+        "brightness": 0.397,
+        "contrast": 0.228,
+        "saturation": 0.103,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\669846967_18582977938049031_939833814684061084_n.jpg",
+      "name": "669846967_18582977938049031_939833814684061084_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.1,
+        "contrast": 0.133,
+        "saturation": 0.057,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\670407402_18582978019049031_2721621531588605481_n.jpg",
+      "name": "670407402_18582978019049031_2721621531588605481_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.072,
+        "contrast": 0.116,
+        "saturation": 0.031,
+        "lighting": "dark",
+        "contrast_level": "low",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\671859657_17867330172668192_6491356872221587879_n.jpg",
+      "name": "671859657_17867330172668192_6491356872221587879_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.314,
+        "contrast": 0.254,
+        "saturation": 0.091,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "file": "data\\photographers\\P03_Leena_Thomas\\media\\672410974_18458332354102359_8802881131142943485_n.jpg",
+      "name": "672410974_18458332354102359_8802881131142943485_n.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 960,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.223,
+        "contrast": 0.173,
+        "saturation": 0.112,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "PO4_Drift",
+      "file": "data\\photographers\\PO4_Drift\\media\\20250923T183847233ZUTCimage0.png",
+      "name": "20250923T183847233ZUTCimage0.png",
+      "extension": ".png",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 637,
+        "height": 800,
+        "aspect_ratio": 0.796,
+        "orientation": "portrait",
+        "brightness": 0.38,
+        "contrast": 0.194,
+        "saturation": 0.051,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "PO4_Drift",
+      "file": "data\\photographers\\PO4_Drift\\media\\20250923T184357748ZUTCimage0.png",
+      "name": "20250923T184357748ZUTCimage0.png",
+      "extension": ".png",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 800,
+        "height": 638,
+        "aspect_ratio": 1.254,
+        "orientation": "landscape",
+        "brightness": 0.436,
+        "contrast": 0.326,
+        "saturation": 0.287,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "PO4_Drift",
+      "file": "data\\photographers\\PO4_Drift\\media\\20250924T064005020ZUTCimage0.png",
+      "name": "20250924T064005020ZUTCimage0.png",
+      "extension": ".png",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 776,
+        "height": 800,
+        "aspect_ratio": 0.97,
+        "orientation": "square_or_near_square",
+        "brightness": 0.376,
+        "contrast": 0.261,
+        "saturation": 0.1,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "PO4_Drift",
+      "file": "data\\photographers\\PO4_Drift\\media\\20250925T125803554ZUTCimage0.png",
+      "name": "20250925T125803554ZUTCimage0.png",
+      "extension": ".png",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 800,
+        "height": 800,
+        "aspect_ratio": 1.0,
+        "orientation": "square_or_near_square",
+        "brightness": 0.423,
+        "contrast": 0.28,
+        "saturation": 0.114,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "file": "data\\photographers\\PO5_Frames\\media\\20250720T201756066ZUTC352c0d6f-7e85-44d6-968c-37c505a1ef4c.jpg",
+      "name": "20250720T201756066ZUTC352c0d6f-7e85-44d6-968c-37c505a1ef4c.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 3859,
+        "height": 2894,
+        "aspect_ratio": 1.333,
+        "orientation": "landscape",
+        "brightness": 0.409,
+        "contrast": 0.274,
+        "saturation": 0.287,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "file": "data\\photographers\\PO5_Frames\\media\\20250720T202151397ZUTCa86353ed-8705-4600-b7c0-d16ee62733c2.jpg",
+      "name": "20250720T202151397ZUTCa86353ed-8705-4600-b7c0-d16ee62733c2.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 5568,
+        "height": 3712,
+        "aspect_ratio": 1.5,
+        "orientation": "landscape",
+        "brightness": 0.418,
+        "contrast": 0.21,
+        "saturation": 0.242,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "file": "data\\photographers\\PO5_Frames\\media\\20250720T202449728ZUTC4f82bf1e-7884-45f5-8b42-608dde96b1db.jpg",
+      "name": "20250720T202449728ZUTC4f82bf1e-7884-45f5-8b42-608dde96b1db.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 4096,
+        "height": 3072,
+        "aspect_ratio": 1.333,
+        "orientation": "landscape",
+        "brightness": 0.541,
+        "contrast": 0.236,
+        "saturation": 0.145,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "file": "data\\photographers\\PO5_Frames\\media\\20250811T215431642ZUTCf01f13d7-c534-4067-bb63-f24ba353158e.jpg",
+      "name": "20250811T215431642ZUTCf01f13d7-c534-4067-bb63-f24ba353158e.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 2725,
+        "height": 3631,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.57,
+        "contrast": 0.228,
+        "saturation": 0.146,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "file": "data\\photographers\\PO5_Frames\\media\\20250811T220343256ZUTC25f3203f-9b7a-4bc9-86b3-488e7efddcc9.jpg",
+      "name": "20250811T220343256ZUTC25f3203f-9b7a-4bc9-86b3-488e7efddcc9.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 2476,
+        "height": 1652,
+        "aspect_ratio": 1.499,
+        "orientation": "landscape",
+        "brightness": 0.469,
+        "contrast": 0.095,
+        "saturation": 0.353,
+        "lighting": "balanced",
+        "contrast_level": "low",
+        "color_level": "vibrant"
+      }
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "file": "data\\photographers\\PO5_Frames\\media\\20250813T161646030ZUTC6bcfaa33-a853-4464-959a-4d066856b159.jpg",
+      "name": "20250813T161646030ZUTC6bcfaa33-a853-4464-959a-4d066856b159.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 5568,
+        "height": 3712,
+        "aspect_ratio": 1.5,
+        "orientation": "landscape",
+        "brightness": 0.488,
+        "contrast": 0.255,
+        "saturation": 0.154,
+        "lighting": "balanced",
+        "contrast_level": "high",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "file": "data\\photographers\\PO5_Frames\\media\\36c2003b-aa0f-4e10-8950-facba57cd706Sunflower_20251227040241.jpeg",
+      "name": "36c2003b-aa0f-4e10-8950-facba57cd706Sunflower_20251227040241.jpeg",
+      "extension": ".jpeg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 809,
+        "height": 1080,
+        "aspect_ratio": 0.749,
+        "orientation": "portrait",
+        "brightness": 0.307,
+        "contrast": 0.156,
+        "saturation": 0.282,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "file": "data\\photographers\\PO5_Frames\\media\\875ac26c-f559-4a85-8fad-6bd4d5dae2e504_Two_Worlds_One_Smile_Monojit_Dutta-1_20251227033830.jpg",
+      "name": "875ac26c-f559-4a85-8fad-6bd4d5dae2e504_Two_Worlds_One_Smile_Monojit_Dutta-1_20251227033830.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 810,
+        "height": 1080,
+        "aspect_ratio": 0.75,
+        "orientation": "portrait",
+        "brightness": 0.324,
+        "contrast": 0.235,
+        "saturation": 0.0,
+        "lighting": "balanced",
+        "contrast_level": "moderate",
+        "color_level": "muted"
+      }
+    },
+    {
+      "artist_id": "M01_Meera_Arjun",
+      "file": "data\\musicians\\M01_Meera_Arjun\\media\\35860-408654164.mp4",
+      "name": "35860-408654164.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 630,
+        "fps": 29.97,
+        "duration_seconds": 21.02,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.047,
+            "contrast": 0.107
+          },
+          {
+            "frame_index": 157,
+            "time_seconds": 5.24,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.051,
+            "contrast": 0.106
+          },
+          {
+            "frame_index": 314,
+            "time_seconds": 10.48,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.283,
+            "contrast": 0.242
+          },
+          {
+            "frame_index": 471,
+            "time_seconds": 15.72,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.22,
+            "contrast": 0.235
+          },
+          {
+            "frame_index": 629,
+            "time_seconds": 20.99,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.1,
+            "contrast": 0.166
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M01_Meera_Arjun",
+      "file": "data\\musicians\\M01_Meera_Arjun\\media\\35863-408654169.mp4",
+      "name": "35863-408654169.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 622,
+        "fps": 29.97,
+        "duration_seconds": 20.75,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.035,
+            "contrast": 0.08
+          },
+          {
+            "frame_index": 155,
+            "time_seconds": 5.17,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.094,
+            "contrast": 0.147
+          },
+          {
+            "frame_index": 310,
+            "time_seconds": 10.34,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.303,
+            "contrast": 0.302
+          },
+          {
+            "frame_index": 465,
+            "time_seconds": 15.52,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.437,
+            "contrast": 0.271
+          },
+          {
+            "frame_index": 621,
+            "time_seconds": 20.72,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.44,
+            "contrast": 0.272
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M01_Meera_Arjun",
+      "file": "data\\musicians\\M01_Meera_Arjun\\media\\35865-408654178.mp4",
+      "name": "35865-408654178.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 622,
+        "fps": 29.97,
+        "duration_seconds": 20.75,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.117,
+            "contrast": 0.149
+          },
+          {
+            "frame_index": 155,
+            "time_seconds": 5.17,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.121,
+            "contrast": 0.157
+          },
+          {
+            "frame_index": 310,
+            "time_seconds": 10.34,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.121,
+            "contrast": 0.153
+          },
+          {
+            "frame_index": 465,
+            "time_seconds": 15.52,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.109,
+            "contrast": 0.146
+          },
+          {
+            "frame_index": 621,
+            "time_seconds": 20.72,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.111,
+            "contrast": 0.145
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M01_Meera_Arjun",
+      "file": "data\\musicians\\M01_Meera_Arjun\\media\\35868-408654193.mp4",
+      "name": "35868-408654193.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 586,
+        "fps": 29.97,
+        "duration_seconds": 19.55,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.127,
+            "contrast": 0.183
+          },
+          {
+            "frame_index": 146,
+            "time_seconds": 4.87,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.12,
+            "contrast": 0.169
+          },
+          {
+            "frame_index": 292,
+            "time_seconds": 9.74,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.051,
+            "contrast": 0.078
+          },
+          {
+            "frame_index": 438,
+            "time_seconds": 14.61,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.352,
+            "contrast": 0.347
+          },
+          {
+            "frame_index": 585,
+            "time_seconds": 19.52,
+            "width": 1920,
+            "height": 1080,
+            "aspect_ratio": 1.778,
+            "brightness": 0.257,
+            "contrast": 0.276
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M01_Meera_Arjun",
+      "file": "data\\musicians\\M01_Meera_Arjun\\media\\MA_cafe_demo_take1.wav",
+      "name": "MA_cafe_demo_take1.wav",
+      "extension": ".wav",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M01_Meera_Arjun",
+      "file": "data\\musicians\\M01_Meera_Arjun\\media\\MA_upbeat_medley_rehearsal.wav",
+      "name": "MA_upbeat_medley_rehearsal.wav",
+      "extension": ".wav",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M02_Neon_Junction",
+      "file": "data\\musicians\\M02_Neon_Junction\\media\\ahsleysnow-feel-like-home-523056.mp3",
+      "name": "ahsleysnow-feel-like-home-523056.mp3",
+      "extension": ".mp3",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M02_Neon_Junction",
+      "file": "data\\musicians\\M02_Neon_Junction\\media\\alex-morgan-downtempo-chill-electronic-528322.mp3",
+      "name": "alex-morgan-downtempo-chill-electronic-528322.mp3",
+      "extension": ".mp3",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M02_Neon_Junction",
+      "file": "data\\musicians\\M02_Neon_Junction\\media\\holodr3ams-pretty-when-i-fall-419712.mp3",
+      "name": "holodr3ams-pretty-when-i-fall-419712.mp3",
+      "extension": ".mp3",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M02_Neon_Junction",
+      "file": "data\\musicians\\M02_Neon_Junction\\media\\sub_clair-electronic-586100.mp3",
+      "name": "sub_clair-electronic-586100.mp3",
+      "extension": ".mp3",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M03_Raghav_Sen",
+      "file": "data\\musicians\\M03_Raghav_Sen\\media\\alanajordan-letting-go-342368.mp3",
+      "name": "alanajordan-letting-go-342368.mp3",
+      "extension": ".mp3",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M03_Raghav_Sen",
+      "file": "data\\musicians\\M03_Raghav_Sen\\media\\folk_acoustic-summer-walk-152722.mp3",
+      "name": "folk_acoustic-summer-walk-152722.mp3",
+      "extension": ".mp3",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M03_Raghav_Sen",
+      "file": "data\\musicians\\M03_Raghav_Sen\\media\\swantwirls-quotthe-shared-moonquot-french-male-vocals-ballad-slow-489373.mp3",
+      "name": "swantwirls-quotthe-shared-moonquot-french-male-vocals-ballad-slow-489373.mp3",
+      "extension": ".mp3",
+      "type": "audio",
+      "analysis_type": "unsupported",
+      "status": "skipped",
+      "reason": "Unsupported media type"
+    },
+    {
+      "artist_id": "M04_KillRush",
+      "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_214956_321.mp4",
+      "name": "VID_20260820_214956_321.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2581,
+        "fps": 30.0,
+        "duration_seconds": 86.03,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.163,
+            "contrast": 0.125
+          },
+          {
+            "frame_index": 645,
+            "time_seconds": 21.5,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.154,
+            "contrast": 0.127
+          },
+          {
+            "frame_index": 1290,
+            "time_seconds": 43.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.148,
+            "contrast": 0.125
+          },
+          {
+            "frame_index": 1935,
+            "time_seconds": 64.5,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.134,
+            "contrast": 0.124
+          },
+          {
+            "frame_index": 2580,
+            "time_seconds": 86.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.037,
+            "contrast": 0.069
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M04_KillRush",
+      "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_215053_667.mp4",
+      "name": "VID_20260820_215053_667.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1730,
+        "fps": 30.0,
+        "duration_seconds": 57.67,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.0,
+            "contrast": 0.0
+          },
+          {
+            "frame_index": 432,
+            "time_seconds": 14.4,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.082,
+            "contrast": 0.155
+          },
+          {
+            "frame_index": 864,
+            "time_seconds": 28.8,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.081,
+            "contrast": 0.153
+          },
+          {
+            "frame_index": 1296,
+            "time_seconds": 43.2,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.082,
+            "contrast": 0.154
+          },
+          {
+            "frame_index": 1729,
+            "time_seconds": 57.63,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.023,
+            "contrast": 0.073
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M04_KillRush",
+      "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_215432_704.mp4",
+      "name": "VID_20260820_215432_704.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2616,
+        "fps": 30.0,
+        "duration_seconds": 87.2,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.0,
+            "contrast": 0.0
+          },
+          {
+            "frame_index": 653,
+            "time_seconds": 21.77,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.274,
+            "contrast": 0.349
+          },
+          {
+            "frame_index": 1307,
+            "time_seconds": 43.57,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.264,
+            "contrast": 0.34
+          },
+          {
+            "frame_index": 1961,
+            "time_seconds": 65.37,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.251,
+            "contrast": 0.331
+          },
+          {
+            "frame_index": 2615,
+            "time_seconds": 87.17,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.07,
+            "contrast": 0.105
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M04_KillRush",
+      "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_215633_211.mp4",
+      "name": "VID_20260820_215633_211.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2881,
+        "fps": 30.0,
+        "duration_seconds": 96.03,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.23,
+            "contrast": 0.318
+          },
+          {
+            "frame_index": 720,
+            "time_seconds": 24.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.241,
+            "contrast": 0.327
+          },
+          {
+            "frame_index": 1440,
+            "time_seconds": 48.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.238,
+            "contrast": 0.325
+          },
+          {
+            "frame_index": 2160,
+            "time_seconds": 72.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.235,
+            "contrast": 0.326
+          },
+          {
+            "frame_index": 2880,
+            "time_seconds": 96.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.06,
+            "contrast": 0.1
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M04_KillRush",
+      "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_215739_384.mp4",
+      "name": "VID_20260820_215739_384.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2100,
+        "fps": 30.0,
+        "duration_seconds": 70.0,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.12,
+            "contrast": 0.209
+          },
+          {
+            "frame_index": 524,
+            "time_seconds": 17.47,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.122,
+            "contrast": 0.209
+          },
+          {
+            "frame_index": 1049,
+            "time_seconds": 34.97,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.122,
+            "contrast": 0.21
+          },
+          {
+            "frame_index": 1574,
+            "time_seconds": 52.47,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.122,
+            "contrast": 0.21
+          },
+          {
+            "frame_index": 2099,
+            "time_seconds": 69.97,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.034,
+            "contrast": 0.081
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "file": "data\\musicians\\M05_Lunar_Noise\\media\\_storage_emulated_0_Movies_Instagram_VID_20260820_220359_022.mp4",
+      "name": "_storage_emulated_0_Movies_Instagram_VID_20260820_220359_022.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1710,
+        "fps": 30.0,
+        "duration_seconds": 57.0,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.377,
+            "contrast": 0.138
+          },
+          {
+            "frame_index": 427,
+            "time_seconds": 14.23,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.28,
+            "contrast": 0.134
+          },
+          {
+            "frame_index": 854,
+            "time_seconds": 28.47,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.286,
+            "contrast": 0.151
+          },
+          {
+            "frame_index": 1281,
+            "time_seconds": 42.7,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.286,
+            "contrast": 0.15
+          },
+          {
+            "frame_index": 1709,
+            "time_seconds": 56.97,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.071,
+            "contrast": 0.07
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_220500_334.mp4",
+      "name": "VID_20260820_220500_334.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1704,
+        "fps": 30.0,
+        "duration_seconds": 56.8,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.207,
+            "contrast": 0.186
+          },
+          {
+            "frame_index": 425,
+            "time_seconds": 14.17,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.169,
+            "contrast": 0.205
+          },
+          {
+            "frame_index": 851,
+            "time_seconds": 28.37,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.169,
+            "contrast": 0.206
+          },
+          {
+            "frame_index": 1277,
+            "time_seconds": 42.57,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.167,
+            "contrast": 0.2
+          },
+          {
+            "frame_index": 1703,
+            "time_seconds": 56.77,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.043,
+            "contrast": 0.077
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_220534_412.mp4",
+      "name": "VID_20260820_220534_412.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1839,
+        "fps": 30.0,
+        "duration_seconds": 61.3,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.478,
+            "contrast": 0.226
+          },
+          {
+            "frame_index": 459,
+            "time_seconds": 15.3,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.385,
+            "contrast": 0.214
+          },
+          {
+            "frame_index": 919,
+            "time_seconds": 30.63,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.493,
+            "contrast": 0.065
+          },
+          {
+            "frame_index": 1378,
+            "time_seconds": 45.93,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.394,
+            "contrast": 0.206
+          },
+          {
+            "frame_index": 1838,
+            "time_seconds": 61.27,
+            "width": 480,
+            "height": 854,
+            "aspect_ratio": 0.562,
+            "brightness": 0.097,
+            "contrast": 0.08
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_220736_918.mp4",
+      "name": "VID_20260820_220736_918.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2179,
+        "fps": 30.0,
+        "duration_seconds": 72.63,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.212,
+            "contrast": 0.123
+          },
+          {
+            "frame_index": 544,
+            "time_seconds": 18.13,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.261,
+            "contrast": 0.146
+          },
+          {
+            "frame_index": 1089,
+            "time_seconds": 36.3,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.264,
+            "contrast": 0.158
+          },
+          {
+            "frame_index": 1633,
+            "time_seconds": 54.43,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.262,
+            "contrast": 0.146
+          },
+          {
+            "frame_index": 2178,
+            "time_seconds": 72.6,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.063,
+            "contrast": 0.074
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_220933_637.mp4",
+      "name": "VID_20260820_220933_637.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1599,
+        "fps": 30.0,
+        "duration_seconds": 53.3,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.148,
+            "contrast": 0.245
+          },
+          {
+            "frame_index": 399,
+            "time_seconds": 13.3,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.148,
+            "contrast": 0.247
+          },
+          {
+            "frame_index": 799,
+            "time_seconds": 26.63,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.148,
+            "contrast": 0.248
+          },
+          {
+            "frame_index": 1198,
+            "time_seconds": 39.93,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.147,
+            "contrast": 0.245
+          },
+          {
+            "frame_index": 1598,
+            "time_seconds": 53.27,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.034,
+            "contrast": 0.091
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_221016_264.mp4",
+      "name": "VID_20260820_221016_264.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2200,
+        "fps": 30.0,
+        "duration_seconds": 73.33,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.206,
+            "contrast": 0.093
+          },
+          {
+            "frame_index": 549,
+            "time_seconds": 18.3,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.219,
+            "contrast": 0.116
+          },
+          {
+            "frame_index": 1099,
+            "time_seconds": 36.63,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.222,
+            "contrast": 0.127
+          },
+          {
+            "frame_index": 1649,
+            "time_seconds": 54.97,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.22,
+            "contrast": 0.122
+          },
+          {
+            "frame_index": 2199,
+            "time_seconds": 73.3,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.056,
+            "contrast": 0.073
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_221046_879.mp4",
+      "name": "VID_20260820_221046_879.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1615,
+        "fps": 30.0,
+        "duration_seconds": 53.83,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.0,
+            "contrast": 0.0
+          },
+          {
+            "frame_index": 403,
+            "time_seconds": 13.43,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.152,
+            "contrast": 0.202
+          },
+          {
+            "frame_index": 807,
+            "time_seconds": 26.9,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.152,
+            "contrast": 0.198
+          },
+          {
+            "frame_index": 1210,
+            "time_seconds": 40.33,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.15,
+            "contrast": 0.196
+          },
+          {
+            "frame_index": 1614,
+            "time_seconds": 53.8,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.04,
+            "contrast": 0.081
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-11391.mp4",
+      "name": "Video-11391.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 855,
+        "fps": 24.0,
+        "duration_seconds": 35.62,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.004,
+            "contrast": 0.0
+          },
+          {
+            "frame_index": 213,
+            "time_seconds": 8.88,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.384,
+            "contrast": 0.271
+          },
+          {
+            "frame_index": 427,
+            "time_seconds": 17.79,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.193,
+            "contrast": 0.209
+          },
+          {
+            "frame_index": 640,
+            "time_seconds": 26.67,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.17,
+            "contrast": 0.201
+          },
+          {
+            "frame_index": 854,
+            "time_seconds": 35.58,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.004,
+            "contrast": 0.0
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-1382.mp4",
+      "name": "Video-1382.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2175,
+        "fps": 30.0,
+        "duration_seconds": 72.5,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.575,
+            "contrast": 0.191
+          },
+          {
+            "frame_index": 543,
+            "time_seconds": 18.1,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.444,
+            "contrast": 0.302
+          },
+          {
+            "frame_index": 1087,
+            "time_seconds": 36.23,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.163,
+            "contrast": 0.278
+          },
+          {
+            "frame_index": 1630,
+            "time_seconds": 54.33,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.308,
+            "contrast": 0.328
+          },
+          {
+            "frame_index": 2174,
+            "time_seconds": 72.47,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.992,
+            "contrast": 0.0
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-42290.mp4",
+      "name": "Video-42290.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1145,
+        "fps": 25.0,
+        "duration_seconds": 45.8,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.219,
+            "contrast": 0.259
+          },
+          {
+            "frame_index": 286,
+            "time_seconds": 11.44,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.285,
+            "contrast": 0.184
+          },
+          {
+            "frame_index": 572,
+            "time_seconds": 22.88,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.402,
+            "contrast": 0.233
+          },
+          {
+            "frame_index": 858,
+            "time_seconds": 34.32,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.319,
+            "contrast": 0.256
+          },
+          {
+            "frame_index": 1144,
+            "time_seconds": 45.76,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.035,
+            "contrast": 0.143
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-43513.mp4",
+      "name": "Video-43513.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 333,
+        "fps": 25.0,
+        "duration_seconds": 13.32,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.198,
+            "contrast": 0.204
+          },
+          {
+            "frame_index": 83,
+            "time_seconds": 3.32,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.264,
+            "contrast": 0.232
+          },
+          {
+            "frame_index": 166,
+            "time_seconds": 6.64,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.198,
+            "contrast": 0.169
+          },
+          {
+            "frame_index": 249,
+            "time_seconds": 9.96,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.24,
+            "contrast": 0.221
+          },
+          {
+            "frame_index": 332,
+            "time_seconds": 13.28,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.007,
+            "contrast": 0.006
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-69962.mp4",
+      "name": "Video-69962.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 665,
+        "fps": 30.0,
+        "duration_seconds": 22.17,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.131,
+            "contrast": 0.157
+          },
+          {
+            "frame_index": 166,
+            "time_seconds": 5.53,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.287,
+            "contrast": 0.185
+          },
+          {
+            "frame_index": 332,
+            "time_seconds": 11.07,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.13,
+            "contrast": 0.122
+          },
+          {
+            "frame_index": 498,
+            "time_seconds": 16.6,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.178,
+            "contrast": 0.141
+          },
+          {
+            "frame_index": 664,
+            "time_seconds": 22.13,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.306,
+            "contrast": 0.182
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-82861.mp4",
+      "name": "Video-82861.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2058,
+        "fps": 30.0,
+        "duration_seconds": 68.6,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.138,
+            "contrast": 0.211
+          },
+          {
+            "frame_index": 514,
+            "time_seconds": 17.13,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.386,
+            "contrast": 0.244
+          },
+          {
+            "frame_index": 1028,
+            "time_seconds": 34.27,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.318,
+            "contrast": 0.226
+          },
+          {
+            "frame_index": 1542,
+            "time_seconds": 51.4,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.058,
+            "contrast": 0.121
+          },
+          {
+            "frame_index": 2057,
+            "time_seconds": 68.57,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.129,
+            "contrast": 0.198
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-84802.mp4",
+      "name": "Video-84802.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 247,
+        "fps": 30.0,
+        "duration_seconds": 8.23,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.189,
+            "contrast": 0.18
+          },
+          {
+            "frame_index": 61,
+            "time_seconds": 2.03,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.211,
+            "contrast": 0.252
+          },
+          {
+            "frame_index": 123,
+            "time_seconds": 4.1,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.282,
+            "contrast": 0.188
+          },
+          {
+            "frame_index": 184,
+            "time_seconds": 6.13,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.298,
+            "contrast": 0.222
+          },
+          {
+            "frame_index": 246,
+            "time_seconds": 8.2,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.394,
+            "contrast": 0.239
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-23970.mp4",
+      "name": "Video-23970.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 497,
+        "fps": 30.0,
+        "duration_seconds": 16.57,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.715,
+            "contrast": 0.327
+          },
+          {
+            "frame_index": 124,
+            "time_seconds": 4.13,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.783,
+            "contrast": 0.288
+          },
+          {
+            "frame_index": 248,
+            "time_seconds": 8.27,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.742,
+            "contrast": 0.309
+          },
+          {
+            "frame_index": 372,
+            "time_seconds": 12.4,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.815,
+            "contrast": 0.265
+          },
+          {
+            "frame_index": 496,
+            "time_seconds": 16.53,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.659,
+            "contrast": 0.402
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-41797.mp4",
+      "name": "Video-41797.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1786,
+        "fps": 25.0,
+        "duration_seconds": 71.44,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1276,
+            "height": 718,
+            "aspect_ratio": 1.777,
+            "brightness": 0.381,
+            "contrast": 0.218
+          },
+          {
+            "frame_index": 446,
+            "time_seconds": 17.84,
+            "width": 1276,
+            "height": 718,
+            "aspect_ratio": 1.777,
+            "brightness": 0.393,
+            "contrast": 0.231
+          },
+          {
+            "frame_index": 892,
+            "time_seconds": 35.68,
+            "width": 1276,
+            "height": 718,
+            "aspect_ratio": 1.777,
+            "brightness": 0.331,
+            "contrast": 0.238
+          },
+          {
+            "frame_index": 1338,
+            "time_seconds": 53.52,
+            "width": 1276,
+            "height": 718,
+            "aspect_ratio": 1.777,
+            "brightness": 0.38,
+            "contrast": 0.245
+          },
+          {
+            "frame_index": 1785,
+            "time_seconds": 71.4,
+            "width": 1276,
+            "height": 718,
+            "aspect_ratio": 1.777,
+            "brightness": 0.019,
+            "contrast": 0.064
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-5523.mp4",
+      "name": "Video-5523.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 5506,
+        "fps": 24.0,
+        "duration_seconds": 229.42,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.177,
+            "contrast": 0.121
+          },
+          {
+            "frame_index": 1376,
+            "time_seconds": 57.33,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.461,
+            "contrast": 0.278
+          },
+          {
+            "frame_index": 2752,
+            "time_seconds": 114.67,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.346,
+            "contrast": 0.208
+          },
+          {
+            "frame_index": 4128,
+            "time_seconds": 172.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.449,
+            "contrast": 0.271
+          },
+          {
+            "frame_index": 5505,
+            "time_seconds": 229.38,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.186,
+            "contrast": 0.178
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-70182.mp4",
+      "name": "Video-70182.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 272,
+        "fps": 29.0,
+        "duration_seconds": 9.38,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.391,
+            "contrast": 0.202
+          },
+          {
+            "frame_index": 67,
+            "time_seconds": 2.31,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.0,
+            "contrast": 0.001
+          },
+          {
+            "frame_index": 135,
+            "time_seconds": 4.66,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.345,
+            "contrast": 0.248
+          },
+          {
+            "frame_index": 203,
+            "time_seconds": 7.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.414,
+            "contrast": 0.251
+          },
+          {
+            "frame_index": 271,
+            "time_seconds": 9.34,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.372,
+            "contrast": 0.267
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-75516.mp4",
+      "name": "Video-75516.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1064,
+        "fps": 24.0,
+        "duration_seconds": 44.33,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.141,
+            "contrast": 0.13
+          },
+          {
+            "frame_index": 265,
+            "time_seconds": 11.04,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.157,
+            "contrast": 0.14
+          },
+          {
+            "frame_index": 531,
+            "time_seconds": 22.12,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.13,
+            "contrast": 0.138
+          },
+          {
+            "frame_index": 797,
+            "time_seconds": 33.21,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.829,
+            "contrast": 0.243
+          },
+          {
+            "frame_index": 1063,
+            "time_seconds": 44.29,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.128,
+            "contrast": 0.136
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-77734.mp4",
+      "name": "Video-77734.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 969,
+        "fps": 29.97,
+        "duration_seconds": 32.33,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.669,
+            "contrast": 0.244
+          },
+          {
+            "frame_index": 242,
+            "time_seconds": 8.07,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.558,
+            "contrast": 0.32
+          },
+          {
+            "frame_index": 484,
+            "time_seconds": 16.15,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.374,
+            "contrast": 0.25
+          },
+          {
+            "frame_index": 726,
+            "time_seconds": 24.22,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.469,
+            "contrast": 0.248
+          },
+          {
+            "frame_index": 968,
+            "time_seconds": 32.3,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.0,
+            "contrast": 0.0
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-9403.mp4",
+      "name": "Video-9403.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2264,
+        "fps": 30.0,
+        "duration_seconds": 75.47,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.407,
+            "contrast": 0.249
+          },
+          {
+            "frame_index": 565,
+            "time_seconds": 18.83,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.414,
+            "contrast": 0.245
+          },
+          {
+            "frame_index": 1131,
+            "time_seconds": 37.7,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.52,
+            "contrast": 0.274
+          },
+          {
+            "frame_index": 1697,
+            "time_seconds": 56.57,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.536,
+            "contrast": 0.239
+          },
+          {
+            "frame_index": 2263,
+            "time_seconds": 75.43,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.119,
+            "contrast": 0.087
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-12136.mp4",
+      "name": "Video-12136.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 328,
+        "fps": 29.97,
+        "duration_seconds": 10.95,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.428,
+            "contrast": 0.221
+          },
+          {
+            "frame_index": 81,
+            "time_seconds": 2.7,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.526,
+            "contrast": 0.296
+          },
+          {
+            "frame_index": 163,
+            "time_seconds": 5.44,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.54,
+            "contrast": 0.319
+          },
+          {
+            "frame_index": 245,
+            "time_seconds": 8.18,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.619,
+            "contrast": 0.32
+          },
+          {
+            "frame_index": 327,
+            "time_seconds": 10.91,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.004,
+            "contrast": 0.0
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-15915.mp4",
+      "name": "Video-15915.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 281,
+        "fps": 30.0,
+        "duration_seconds": 9.37,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.302,
+            "contrast": 0.139
+          },
+          {
+            "frame_index": 70,
+            "time_seconds": 2.33,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.1,
+            "contrast": 0.152
+          },
+          {
+            "frame_index": 140,
+            "time_seconds": 4.67,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.352,
+            "contrast": 0.198
+          },
+          {
+            "frame_index": 210,
+            "time_seconds": 7.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.412,
+            "contrast": 0.21
+          },
+          {
+            "frame_index": 280,
+            "time_seconds": 9.33,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.394,
+            "contrast": 0.266
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-28319.mp4",
+      "name": "Video-28319.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 349,
+        "fps": 30.0,
+        "duration_seconds": 11.63,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.4,
+            "contrast": 0.249
+          },
+          {
+            "frame_index": 87,
+            "time_seconds": 2.9,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.401,
+            "contrast": 0.251
+          },
+          {
+            "frame_index": 174,
+            "time_seconds": 5.8,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.418,
+            "contrast": 0.236
+          },
+          {
+            "frame_index": 261,
+            "time_seconds": 8.7,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.494,
+            "contrast": 0.232
+          },
+          {
+            "frame_index": 348,
+            "time_seconds": 11.6,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.504,
+            "contrast": 0.228
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-32406.mp4",
+      "name": "Video-32406.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 399,
+        "fps": 30.0,
+        "duration_seconds": 13.3,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.421,
+            "contrast": 0.221
+          },
+          {
+            "frame_index": 99,
+            "time_seconds": 3.3,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.401,
+            "contrast": 0.191
+          },
+          {
+            "frame_index": 199,
+            "time_seconds": 6.63,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.388,
+            "contrast": 0.188
+          },
+          {
+            "frame_index": 298,
+            "time_seconds": 9.93,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.502,
+            "contrast": 0.232
+          },
+          {
+            "frame_index": 398,
+            "time_seconds": 13.27,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.005,
+            "contrast": 0.048
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-32465.mp4",
+      "name": "Video-32465.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 328,
+        "fps": 29.97,
+        "duration_seconds": 10.95,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.428,
+            "contrast": 0.221
+          },
+          {
+            "frame_index": 81,
+            "time_seconds": 2.7,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.526,
+            "contrast": 0.296
+          },
+          {
+            "frame_index": 163,
+            "time_seconds": 5.44,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.54,
+            "contrast": 0.319
+          },
+          {
+            "frame_index": 245,
+            "time_seconds": 8.18,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.619,
+            "contrast": 0.32
+          },
+          {
+            "frame_index": 327,
+            "time_seconds": 10.91,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.004,
+            "contrast": 0.0
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-33770.mp4",
+      "name": "Video-33770.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 358,
+        "fps": 30.0,
+        "duration_seconds": 11.93,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.502,
+            "contrast": 0.234
+          },
+          {
+            "frame_index": 89,
+            "time_seconds": 2.97,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.57,
+            "contrast": 0.205
+          },
+          {
+            "frame_index": 178,
+            "time_seconds": 5.93,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.487,
+            "contrast": 0.228
+          },
+          {
+            "frame_index": 267,
+            "time_seconds": 8.9,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.548,
+            "contrast": 0.227
+          },
+          {
+            "frame_index": 357,
+            "time_seconds": 11.9,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.578,
+            "contrast": 0.166
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-45937.mp4",
+      "name": "Video-45937.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1929,
+        "fps": 30.0,
+        "duration_seconds": 64.3,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.15,
+            "contrast": 0.172
+          },
+          {
+            "frame_index": 482,
+            "time_seconds": 16.07,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.27,
+            "contrast": 0.312
+          },
+          {
+            "frame_index": 964,
+            "time_seconds": 32.13,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.451,
+            "contrast": 0.195
+          },
+          {
+            "frame_index": 1446,
+            "time_seconds": 48.2,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.432,
+            "contrast": 0.193
+          },
+          {
+            "frame_index": 1928,
+            "time_seconds": 64.27,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.028,
+            "contrast": 0.029
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-66106.mp4",
+      "name": "Video-66106.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 726,
+        "fps": 29.97,
+        "duration_seconds": 24.22,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.58,
+            "contrast": 0.083
+          },
+          {
+            "frame_index": 181,
+            "time_seconds": 6.04,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.374,
+            "contrast": 0.237
+          },
+          {
+            "frame_index": 362,
+            "time_seconds": 12.08,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.51,
+            "contrast": 0.111
+          },
+          {
+            "frame_index": 543,
+            "time_seconds": 18.12,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.352,
+            "contrast": 0.221
+          },
+          {
+            "frame_index": 725,
+            "time_seconds": 24.19,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.003,
+            "contrast": 0.003
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-70591.mp4",
+      "name": "Video-70591.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 276,
+        "fps": 30.0,
+        "duration_seconds": 9.2,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.691,
+            "contrast": 0.158
+          },
+          {
+            "frame_index": 68,
+            "time_seconds": 2.27,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.601,
+            "contrast": 0.276
+          },
+          {
+            "frame_index": 137,
+            "time_seconds": 4.57,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.633,
+            "contrast": 0.156
+          },
+          {
+            "frame_index": 206,
+            "time_seconds": 6.87,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.724,
+            "contrast": 0.118
+          },
+          {
+            "frame_index": 275,
+            "time_seconds": 9.17,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.687,
+            "contrast": 0.132
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-73044.mp4",
+      "name": "Video-73044.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1012,
+        "fps": 30.0,
+        "duration_seconds": 33.73,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.374,
+            "contrast": 0.179
+          },
+          {
+            "frame_index": 252,
+            "time_seconds": 8.4,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.481,
+            "contrast": 0.245
+          },
+          {
+            "frame_index": 505,
+            "time_seconds": 16.83,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.373,
+            "contrast": 0.178
+          },
+          {
+            "frame_index": 758,
+            "time_seconds": 25.27,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.368,
+            "contrast": 0.213
+          },
+          {
+            "frame_index": 1011,
+            "time_seconds": 33.7,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.46,
+            "contrast": 0.13
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-82620.mp4",
+      "name": "Video-82620.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1403,
+        "fps": 25.0,
+        "duration_seconds": 56.12,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.0,
+            "contrast": 0.0
+          },
+          {
+            "frame_index": 350,
+            "time_seconds": 14.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.409,
+            "contrast": 0.2
+          },
+          {
+            "frame_index": 701,
+            "time_seconds": 28.04,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.514,
+            "contrast": 0.153
+          },
+          {
+            "frame_index": 1051,
+            "time_seconds": 42.04,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.297,
+            "contrast": 0.219
+          },
+          {
+            "frame_index": 1402,
+            "time_seconds": 56.08,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.937,
+            "contrast": 0.06
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-93517.mp4",
+      "name": "Video-93517.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 436,
+        "fps": 30.0,
+        "duration_seconds": 14.53,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.535,
+            "contrast": 0.252
+          },
+          {
+            "frame_index": 108,
+            "time_seconds": 3.6,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.568,
+            "contrast": 0.226
+          },
+          {
+            "frame_index": 217,
+            "time_seconds": 7.23,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.448,
+            "contrast": 0.298
+          },
+          {
+            "frame_index": 326,
+            "time_seconds": 10.87,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.61,
+            "contrast": 0.234
+          },
+          {
+            "frame_index": 435,
+            "time_seconds": 14.5,
+            "width": 720,
+            "height": 1280,
+            "aspect_ratio": 0.562,
+            "brightness": 0.458,
+            "contrast": 0.184
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\0df61083-dd4f-4133-923f-4d181237d13a_1000185779.jpg",
+      "name": "0df61083-dd4f-4133-923f-4d181237d13a_1000185779.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 1080,
+        "aspect_ratio": 0.667,
+        "orientation": "portrait",
+        "brightness": 0.15,
+        "contrast": 0.15,
+        "saturation": 0.221,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\1666cefa-0524-45b6-a064-20b461e1cb20_1000185783.jpg",
+      "name": "1666cefa-0524-45b6-a064-20b461e1cb20_1000185783.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 1080,
+        "aspect_ratio": 0.667,
+        "orientation": "portrait",
+        "brightness": 0.204,
+        "contrast": 0.145,
+        "saturation": 0.253,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\88816920-09ae-4f8a-be19-a53a38079314_1000074641.mp4",
+      "name": "88816920-09ae-4f8a-be19-a53a38079314_1000074641.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1669,
+        "fps": 23.98,
+        "duration_seconds": 69.61,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.129,
+            "contrast": 0.2
+          },
+          {
+            "frame_index": 417,
+            "time_seconds": 17.39,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.574,
+            "contrast": 0.33
+          },
+          {
+            "frame_index": 834,
+            "time_seconds": 34.78,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.537,
+            "contrast": 0.267
+          },
+          {
+            "frame_index": 1251,
+            "time_seconds": 52.18,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.26,
+            "contrast": 0.259
+          },
+          {
+            "frame_index": 1668,
+            "time_seconds": 69.57,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.37,
+            "contrast": 0.259
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\9540acd8-653c-4df5-b65d-a43ef80d7eff_1000185780.jpg",
+      "name": "9540acd8-653c-4df5-b65d-a43ef80d7eff_1000185780.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 1080,
+        "aspect_ratio": 0.667,
+        "orientation": "portrait",
+        "brightness": 0.124,
+        "contrast": 0.131,
+        "saturation": 0.171,
+        "lighting": "dark",
+        "contrast_level": "moderate",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\a03e48d1-2e2c-4495-a100-51cf10da6505_1000185790.jpg",
+      "name": "a03e48d1-2e2c-4495-a100-51cf10da6505_1000185790.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 720,
+        "height": 1080,
+        "aspect_ratio": 0.667,
+        "orientation": "portrait",
+        "brightness": 0.179,
+        "contrast": 0.117,
+        "saturation": 0.241,
+        "lighting": "dark",
+        "contrast_level": "low",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\c31b5529-8290-4f38-9802-24ff9e7ff38d_1000185789.jpg",
+      "name": "c31b5529-8290-4f38-9802-24ff9e7ff38d_1000185789.jpg",
+      "extension": ".jpg",
+      "type": "image",
+      "analysis_type": "image",
+      "visual_analysis": {
+        "status": "ok",
+        "width": 1080,
+        "height": 720,
+        "aspect_ratio": 1.5,
+        "orientation": "landscape",
+        "brightness": 0.211,
+        "contrast": 0.11,
+        "saturation": 0.262,
+        "lighting": "dark",
+        "contrast_level": "low",
+        "color_level": "moderate"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\d6eaed46-e96b-45d6-a93c-118258b35503_1000181677.mp4",
+      "name": "d6eaed46-e96b-45d6-a93c-118258b35503_1000181677.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 815,
+        "fps": 25.0,
+        "duration_seconds": 32.6,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.105,
+            "contrast": 0.176
+          },
+          {
+            "frame_index": 203,
+            "time_seconds": 8.12,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.203,
+            "contrast": 0.286
+          },
+          {
+            "frame_index": 407,
+            "time_seconds": 16.28,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.13,
+            "contrast": 0.191
+          },
+          {
+            "frame_index": 610,
+            "time_seconds": 24.4,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.154,
+            "contrast": 0.247
+          },
+          {
+            "frame_index": 814,
+            "time_seconds": 32.56,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.003,
+            "contrast": 0.005
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\dabdcb72-81e8-4980-b4b2-47e883bed011_1000184725.mp4",
+      "name": "dabdcb72-81e8-4980-b4b2-47e883bed011_1000184725.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1787,
+        "fps": 25.0,
+        "duration_seconds": 71.48,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.002,
+            "contrast": 0.031
+          },
+          {
+            "frame_index": 446,
+            "time_seconds": 17.84,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.415,
+            "contrast": 0.24
+          },
+          {
+            "frame_index": 893,
+            "time_seconds": 35.72,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.277,
+            "contrast": 0.171
+          },
+          {
+            "frame_index": 1339,
+            "time_seconds": 53.56,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.297,
+            "contrast": 0.163
+          },
+          {
+            "frame_index": 1786,
+            "time_seconds": 71.44,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.0,
+            "contrast": 0.0
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "file": "data\\video_editors\\VO4_Shivam_media\\Work\\e0d42ba4-a2ef-4f51-804c-ab55ee6335b2_1000167312.mp4",
+      "name": "e0d42ba4-a2ef-4f51-804c-ab55ee6335b2_1000167312.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 539,
+        "fps": 25.0,
+        "duration_seconds": 21.56,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.39,
+            "contrast": 0.203
+          },
+          {
+            "frame_index": 134,
+            "time_seconds": 5.36,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.223,
+            "contrast": 0.181
+          },
+          {
+            "frame_index": 269,
+            "time_seconds": 10.76,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.822,
+            "contrast": 0.205
+          },
+          {
+            "frame_index": 403,
+            "time_seconds": 16.12,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.536,
+            "contrast": 0.14
+          },
+          {
+            "frame_index": 538,
+            "time_seconds": 21.52,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.704,
+            "contrast": 0.22
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "file": "data\\video_editors\\VO5_Roshan\\media\\4320_Samsung_Event_Videography.mp4",
+      "name": "4320_Samsung_Event_Videography.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2251,
+        "fps": 30.0,
+        "duration_seconds": 75.03,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.375,
+            "contrast": 0.177
+          },
+          {
+            "frame_index": 562,
+            "time_seconds": 18.73,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.619,
+            "contrast": 0.147
+          },
+          {
+            "frame_index": 1125,
+            "time_seconds": 37.5,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.245,
+            "contrast": 0.182
+          },
+          {
+            "frame_index": 1687,
+            "time_seconds": 56.23,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.337,
+            "contrast": 0.247
+          },
+          {
+            "frame_index": 2250,
+            "time_seconds": 75.0,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.012,
+            "contrast": 0.102
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "file": "data\\video_editors\\VO5_Roshan\\media\\4321_Gym_Videography.mov",
+      "name": "4321_Gym_Videography.mov",
+      "extension": ".mov",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 978,
+        "fps": 29.97,
+        "duration_seconds": 32.63,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 2880,
+            "height": 2160,
+            "aspect_ratio": 1.333,
+            "brightness": 0.591,
+            "contrast": 0.302
+          },
+          {
+            "frame_index": 244,
+            "time_seconds": 8.14,
+            "width": 2880,
+            "height": 2160,
+            "aspect_ratio": 1.333,
+            "brightness": 0.346,
+            "contrast": 0.329
+          },
+          {
+            "frame_index": 488,
+            "time_seconds": 16.28,
+            "width": 2880,
+            "height": 2160,
+            "aspect_ratio": 1.333,
+            "brightness": 0.233,
+            "contrast": 0.261
+          },
+          {
+            "frame_index": 732,
+            "time_seconds": 24.42,
+            "width": 2880,
+            "height": 2160,
+            "aspect_ratio": 1.333,
+            "brightness": 0.161,
+            "contrast": 0.175
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "file": "data\\video_editors\\VO5_Roshan\\media\\4322_Music_Video.mov",
+      "name": "4322_Music_Video.mov",
+      "extension": ".mov",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 997,
+        "fps": 29.97,
+        "duration_seconds": 33.27,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.159,
+            "contrast": 0.199
+          },
+          {
+            "frame_index": 249,
+            "time_seconds": 8.31,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.097,
+            "contrast": 0.141
+          },
+          {
+            "frame_index": 498,
+            "time_seconds": 16.62,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.074,
+            "contrast": 0.11
+          },
+          {
+            "frame_index": 747,
+            "time_seconds": 24.93,
+            "width": 1080,
+            "height": 1920,
+            "aspect_ratio": 0.562,
+            "brightness": 0.128,
+            "contrast": 0.156
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "file": "data\\video_editors\\VO5_Roshan\\media\\4323_Cafe_videography.mov",
+      "name": "4323_Cafe_videography.mov",
+      "extension": ".mov",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 668,
+        "fps": 20.02,
+        "duration_seconds": 33.37,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.263,
+            "contrast": 0.234
+          },
+          {
+            "frame_index": 166,
+            "time_seconds": 8.29,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.373,
+            "contrast": 0.279
+          },
+          {
+            "frame_index": 333,
+            "time_seconds": 16.63,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.303,
+            "contrast": 0.25
+          },
+          {
+            "frame_index": 500,
+            "time_seconds": 24.98,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.209,
+            "contrast": 0.223
+          },
+          {
+            "frame_index": 667,
+            "time_seconds": 33.32,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.305,
+            "contrast": 0.187
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "file": "data\\video_editors\\VO5_Roshan\\media\\4331_EDITING_WORK.mp4",
+      "name": "4331_EDITING_WORK.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 350,
+        "fps": 25.0,
+        "duration_seconds": 14.0,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.899,
+            "contrast": 0.223
+          },
+          {
+            "frame_index": 87,
+            "time_seconds": 3.48,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.896,
+            "contrast": 0.224
+          },
+          {
+            "frame_index": 174,
+            "time_seconds": 6.96,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.863,
+            "contrast": 0.251
+          },
+          {
+            "frame_index": 261,
+            "time_seconds": 10.44,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.861,
+            "contrast": 0.252
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "file": "data\\video_editors\\VO5_Roshan\\media\\4332_Mini_Vlog_edit.mov",
+      "name": "4332_Mini_Vlog_edit.mov",
+      "extension": ".mov",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 1873,
+        "fps": 25.0,
+        "duration_seconds": 74.93,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.133,
+            "contrast": 0.095
+          },
+          {
+            "frame_index": 468,
+            "time_seconds": 18.72,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.361,
+            "contrast": 0.139
+          },
+          {
+            "frame_index": 936,
+            "time_seconds": 37.45,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.214,
+            "contrast": 0.161
+          },
+          {
+            "frame_index": 1404,
+            "time_seconds": 56.17,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.216,
+            "contrast": 0.194
+          },
+          {
+            "frame_index": 1872,
+            "time_seconds": 74.89,
+            "width": 640,
+            "height": 360,
+            "aspect_ratio": 1.778,
+            "brightness": 0.189,
+            "contrast": 0.136
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "file": "data\\video_editors\\VO5_Roshan\\media\\4345_BTS_MODI_JI.mp4",
+      "name": "4345_BTS_MODI_JI.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 793,
+        "fps": 30.0,
+        "duration_seconds": 26.43,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 540,
+            "height": 960,
+            "aspect_ratio": 0.562,
+            "brightness": 0.529,
+            "contrast": 0.23
+          },
+          {
+            "frame_index": 198,
+            "time_seconds": 6.6,
+            "width": 540,
+            "height": 960,
+            "aspect_ratio": 0.562,
+            "brightness": 0.422,
+            "contrast": 0.224
+          },
+          {
+            "frame_index": 396,
+            "time_seconds": 13.2,
+            "width": 540,
+            "height": 960,
+            "aspect_ratio": 0.562,
+            "brightness": 0.402,
+            "contrast": 0.194
+          },
+          {
+            "frame_index": 594,
+            "time_seconds": 19.8,
+            "width": 540,
+            "height": 960,
+            "aspect_ratio": 0.562,
+            "brightness": 0.378,
+            "contrast": 0.218
+          },
+          {
+            "frame_index": 792,
+            "time_seconds": 26.4,
+            "width": 540,
+            "height": 960,
+            "aspect_ratio": 0.562,
+            "brightness": 0.478,
+            "contrast": 0.243
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "file": "data\\video_editors\\VO5_Roshan\\media\\_Music_Events.mp4",
+      "name": "_Music_Events.mp4",
+      "extension": ".mp4",
+      "type": "video",
+      "analysis_type": "video",
+      "visual_analysis": {
+        "status": "ok",
+        "frame_count": 2067,
+        "fps": 29.96,
+        "duration_seconds": 69.0,
+        "sampled_frames": [
+          {
+            "frame_index": 0,
+            "time_seconds": 0.0,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.552,
+            "contrast": 0.261
+          },
+          {
+            "frame_index": 516,
+            "time_seconds": 17.22,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.3,
+            "contrast": 0.227
+          },
+          {
+            "frame_index": 1033,
+            "time_seconds": 34.48,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.42,
+            "contrast": 0.178
+          },
+          {
+            "frame_index": 1549,
+            "time_seconds": 51.71,
+            "width": 360,
+            "height": 640,
+            "aspect_ratio": 0.562,
+            "brightness": 0.458,
+            "contrast": 0.334
+          }
+        ],
+        "sampling_method": "5 representative frames"
+      }
+    }
+  ],
+  "methodology": {
+    "image_sampling": "All supplied image assets inspected for lightweight observable visual signals.",
+    "video_sampling": "Representative frames sampled instead of processing every frame.",
+    "external_models": false,
+    "claims_vs_evidence": "Media observations are separate from profile claims."
+  }
+}

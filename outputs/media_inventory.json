@@ -1,0 +1,827 @@
+[
+  {
+    "artist_id": "P01_Aanya_Rao",
+    "category": "photographers",
+    "media_count": 9,
+    "media": [
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\587772091_18388610977181645_5390859402103325237_n.jpg",
+        "name": "587772091_18388610977181645_5390859402103325237_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\588248682_18388610974181645_2768095694106311115_n.jpg",
+        "name": "588248682_18388610974181645_2768095694106311115_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\654876028_18440827159113295_420923875456327857_n.jpg",
+        "name": "654876028_18440827159113295_420923875456327857_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\655181081_18440827168113295_5764439845250431447_n.jpg",
+        "name": "655181081_18440827168113295_5764439845250431447_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\655263876_18223863544312302_4251431796425398007_n.jpg",
+        "name": "655263876_18223863544312302_4251431796425398007_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\655871751_18118340938718334_6115286600173335271_n.jpg",
+        "name": "655871751_18118340938718334_6115286600173335271_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\655967139_18223863535312302_3072422796630024834_n.jpg",
+        "name": "655967139_18223863535312302_3072422796630024834_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\655967441_18440827258113295_1893808236507166776_n.jpg",
+        "name": "655967441_18440827258113295_1893808236507166776_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P01_Aanya_Rao\\media\\675457826_18371412484203219_8002499830836553801_n.jpeg",
+        "name": "675457826_18371412484203219_8002499830836553801_n.jpeg",
+        "extension": ".jpeg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "artist_id": "P02_Kabir_Mehta",
+    "category": "photographers",
+    "media_count": 10,
+    "media": [
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\581888523_18149152837419095_6510529012749050816_n.jpg",
+        "name": "581888523_18149152837419095_6510529012749050816_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\584395302_18193975549332430_7589282168204267782_n.jpg",
+        "name": "584395302_18193975549332430_7589282168204267782_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\589130604_18193975528332430_8271070466375639613_n.jpg",
+        "name": "589130604_18193975528332430_8271070466375639613_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\609878058_18084106841154787_5898780034346918704_n.webp",
+        "name": "609878058_18084106841154787_5898780034346918704_n.webp",
+        "extension": ".webp",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\610850380_18084106811154787_2749123973287611292_n.webp",
+        "name": "610850380_18084106811154787_2749123973287611292_n.webp",
+        "extension": ".webp",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\610905695_18084106829154787_7361777869458644219_n.webp",
+        "name": "610905695_18084106829154787_7361777869458644219_n.webp",
+        "extension": ".webp",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\613639637_18553028863065157_8205418550002430739_n.jpg",
+        "name": "613639637_18553028863065157_8205418550002430739_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\639869357_17932048743192375_4392999254381444166_n.jpg",
+        "name": "639869357_17932048743192375_4392999254381444166_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\736198656_17935296702298321_4359188965840404264_n.webp",
+        "name": "736198656_17935296702298321_4359188965840404264_n.webp",
+        "extension": ".webp",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P02_Kabir_Mehta\\media\\740611437_17935296723298321_4282121541708096718_n.webp",
+        "name": "740611437_17935296723298321_4282121541708096718_n.webp",
+        "extension": ".webp",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "artist_id": "P03_Leena_Thomas",
+    "category": "photographers",
+    "media_count": 21,
+    "media": [
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\472955981_18135833542377008_469825668246561939_n.jpg",
+        "name": "472955981_18135833542377008_469825668246561939_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\474898919_18135833524377008_7619101935522501329_n.jpg",
+        "name": "474898919_18135833524377008_7619101935522501329_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\495094082_18480800233070732_5072622893058829221_n.jpg",
+        "name": "495094082_18480800233070732_5072622893058829221_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\495129960_18480800263070732_1441767438525505640_n.jpg",
+        "name": "495129960_18480800263070732_1441767438525505640_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\568535953_18048233270659994_1343407068267753818_n.jpg",
+        "name": "568535953_18048233270659994_1343407068267753818_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\568686047_18048233231659994_3453830850745898476_n.jpg",
+        "name": "568686047_18048233231659994_3453830850745898476_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\588015115_18384570037150306_6415235776310417168_n.jpg",
+        "name": "588015115_18384570037150306_6415235776310417168_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\588875732_18384570010150306_5108195024455140251_n.jpg",
+        "name": "588875732_18384570010150306_5108195024455140251_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\591146619_18384570076150306_6294007189183836383_n.jpg",
+        "name": "591146619_18384570076150306_6294007189183836383_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\618633014_18053520836690799_1299306511778703052_n.jpg",
+        "name": "618633014_18053520836690799_1299306511778703052_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\619268337_18053520857690799_6505388170890118659_n.jpg",
+        "name": "619268337_18053520857690799_6505388170890118659_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\629021163_18423227311136512_2126157066924389219_n.jpg",
+        "name": "629021163_18423227311136512_2126157066924389219_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\642493804_18423227320136512_5463720996443682399_n.jpg",
+        "name": "642493804_18423227320136512_5463720996443682399_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\649227877_18042522989768372_5990373176719744775_n.jpeg",
+        "name": "649227877_18042522989768372_5990373176719744775_n.jpeg",
+        "extension": ".jpeg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\650059065_18041748788754101_1209241736054735372_n.jpg",
+        "name": "650059065_18041748788754101_1209241736054735372_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\650705980_18035810165785669_4607825306108029841_n.jpg",
+        "name": "650705980_18035810165785669_4607825306108029841_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\659570145_18344121970246912_2217014772362720485_n.jpg",
+        "name": "659570145_18344121970246912_2217014772362720485_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\669846967_18582977938049031_939833814684061084_n.jpg",
+        "name": "669846967_18582977938049031_939833814684061084_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\670407402_18582978019049031_2721621531588605481_n.jpg",
+        "name": "670407402_18582978019049031_2721621531588605481_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\671859657_17867330172668192_6491356872221587879_n.jpg",
+        "name": "671859657_17867330172668192_6491356872221587879_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\P03_Leena_Thomas\\media\\672410974_18458332354102359_8802881131142943485_n.jpg",
+        "name": "672410974_18458332354102359_8802881131142943485_n.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "artist_id": "PO4_Drift",
+    "category": "photographers",
+    "media_count": 4,
+    "media": [
+      {
+        "file": "data\\photographers\\PO4_Drift\\media\\20250923T183847233ZUTCimage0.png",
+        "name": "20250923T183847233ZUTCimage0.png",
+        "extension": ".png",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO4_Drift\\media\\20250923T184357748ZUTCimage0.png",
+        "name": "20250923T184357748ZUTCimage0.png",
+        "extension": ".png",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO4_Drift\\media\\20250924T064005020ZUTCimage0.png",
+        "name": "20250924T064005020ZUTCimage0.png",
+        "extension": ".png",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO4_Drift\\media\\20250925T125803554ZUTCimage0.png",
+        "name": "20250925T125803554ZUTCimage0.png",
+        "extension": ".png",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "artist_id": "PO5_Frames",
+    "category": "photographers",
+    "media_count": 8,
+    "media": [
+      {
+        "file": "data\\photographers\\PO5_Frames\\media\\20250720T201756066ZUTC352c0d6f-7e85-44d6-968c-37c505a1ef4c.jpg",
+        "name": "20250720T201756066ZUTC352c0d6f-7e85-44d6-968c-37c505a1ef4c.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO5_Frames\\media\\20250720T202151397ZUTCa86353ed-8705-4600-b7c0-d16ee62733c2.jpg",
+        "name": "20250720T202151397ZUTCa86353ed-8705-4600-b7c0-d16ee62733c2.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO5_Frames\\media\\20250720T202449728ZUTC4f82bf1e-7884-45f5-8b42-608dde96b1db.jpg",
+        "name": "20250720T202449728ZUTC4f82bf1e-7884-45f5-8b42-608dde96b1db.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO5_Frames\\media\\20250811T215431642ZUTCf01f13d7-c534-4067-bb63-f24ba353158e.jpg",
+        "name": "20250811T215431642ZUTCf01f13d7-c534-4067-bb63-f24ba353158e.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO5_Frames\\media\\20250811T220343256ZUTC25f3203f-9b7a-4bc9-86b3-488e7efddcc9.jpg",
+        "name": "20250811T220343256ZUTC25f3203f-9b7a-4bc9-86b3-488e7efddcc9.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO5_Frames\\media\\20250813T161646030ZUTC6bcfaa33-a853-4464-959a-4d066856b159.jpg",
+        "name": "20250813T161646030ZUTC6bcfaa33-a853-4464-959a-4d066856b159.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO5_Frames\\media\\36c2003b-aa0f-4e10-8950-facba57cd706Sunflower_20251227040241.jpeg",
+        "name": "36c2003b-aa0f-4e10-8950-facba57cd706Sunflower_20251227040241.jpeg",
+        "extension": ".jpeg",
+        "type": "image"
+      },
+      {
+        "file": "data\\photographers\\PO5_Frames\\media\\875ac26c-f559-4a85-8fad-6bd4d5dae2e504_Two_Worlds_One_Smile_Monojit_Dutta-1_20251227033830.jpg",
+        "name": "875ac26c-f559-4a85-8fad-6bd4d5dae2e504_Two_Worlds_One_Smile_Monojit_Dutta-1_20251227033830.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "artist_id": "M01_Meera_Arjun",
+    "category": "musicians",
+    "media_count": 6,
+    "media": [
+      {
+        "file": "data\\musicians\\M01_Meera_Arjun\\media\\35860-408654164.mp4",
+        "name": "35860-408654164.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M01_Meera_Arjun\\media\\35863-408654169.mp4",
+        "name": "35863-408654169.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M01_Meera_Arjun\\media\\35865-408654178.mp4",
+        "name": "35865-408654178.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M01_Meera_Arjun\\media\\35868-408654193.mp4",
+        "name": "35868-408654193.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M01_Meera_Arjun\\media\\MA_cafe_demo_take1.wav",
+        "name": "MA_cafe_demo_take1.wav",
+        "extension": ".wav",
+        "type": "audio"
+      },
+      {
+        "file": "data\\musicians\\M01_Meera_Arjun\\media\\MA_upbeat_medley_rehearsal.wav",
+        "name": "MA_upbeat_medley_rehearsal.wav",
+        "extension": ".wav",
+        "type": "audio"
+      }
+    ]
+  },
+  {
+    "artist_id": "M02_Neon_Junction",
+    "category": "musicians",
+    "media_count": 4,
+    "media": [
+      {
+        "file": "data\\musicians\\M02_Neon_Junction\\media\\ahsleysnow-feel-like-home-523056.mp3",
+        "name": "ahsleysnow-feel-like-home-523056.mp3",
+        "extension": ".mp3",
+        "type": "audio"
+      },
+      {
+        "file": "data\\musicians\\M02_Neon_Junction\\media\\alex-morgan-downtempo-chill-electronic-528322.mp3",
+        "name": "alex-morgan-downtempo-chill-electronic-528322.mp3",
+        "extension": ".mp3",
+        "type": "audio"
+      },
+      {
+        "file": "data\\musicians\\M02_Neon_Junction\\media\\holodr3ams-pretty-when-i-fall-419712.mp3",
+        "name": "holodr3ams-pretty-when-i-fall-419712.mp3",
+        "extension": ".mp3",
+        "type": "audio"
+      },
+      {
+        "file": "data\\musicians\\M02_Neon_Junction\\media\\sub_clair-electronic-586100.mp3",
+        "name": "sub_clair-electronic-586100.mp3",
+        "extension": ".mp3",
+        "type": "audio"
+      }
+    ]
+  },
+  {
+    "artist_id": "M03_Raghav_Sen",
+    "category": "musicians",
+    "media_count": 3,
+    "media": [
+      {
+        "file": "data\\musicians\\M03_Raghav_Sen\\media\\alanajordan-letting-go-342368.mp3",
+        "name": "alanajordan-letting-go-342368.mp3",
+        "extension": ".mp3",
+        "type": "audio"
+      },
+      {
+        "file": "data\\musicians\\M03_Raghav_Sen\\media\\folk_acoustic-summer-walk-152722.mp3",
+        "name": "folk_acoustic-summer-walk-152722.mp3",
+        "extension": ".mp3",
+        "type": "audio"
+      },
+      {
+        "file": "data\\musicians\\M03_Raghav_Sen\\media\\swantwirls-quotthe-shared-moonquot-french-male-vocals-ballad-slow-489373.mp3",
+        "name": "swantwirls-quotthe-shared-moonquot-french-male-vocals-ballad-slow-489373.mp3",
+        "extension": ".mp3",
+        "type": "audio"
+      }
+    ]
+  },
+  {
+    "artist_id": "M04_KillRush",
+    "category": "musicians",
+    "media_count": 5,
+    "media": [
+      {
+        "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_214956_321.mp4",
+        "name": "VID_20260820_214956_321.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_215053_667.mp4",
+        "name": "VID_20260820_215053_667.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_215432_704.mp4",
+        "name": "VID_20260820_215432_704.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_215633_211.mp4",
+        "name": "VID_20260820_215633_211.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M04_KillRush\\media\\VID_20260820_215739_384.mp4",
+        "name": "VID_20260820_215739_384.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "artist_id": "M05_Lunar_Noise",
+    "category": "musicians",
+    "media_count": 7,
+    "media": [
+      {
+        "file": "data\\musicians\\M05_Lunar_Noise\\media\\_storage_emulated_0_Movies_Instagram_VID_20260820_220359_022.mp4",
+        "name": "_storage_emulated_0_Movies_Instagram_VID_20260820_220359_022.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_220500_334.mp4",
+        "name": "VID_20260820_220500_334.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_220534_412.mp4",
+        "name": "VID_20260820_220534_412.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_220736_918.mp4",
+        "name": "VID_20260820_220736_918.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_220933_637.mp4",
+        "name": "VID_20260820_220933_637.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_221016_264.mp4",
+        "name": "VID_20260820_221016_264.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\musicians\\M05_Lunar_Noise\\media\\VID_20260820_221046_879.mp4",
+        "name": "VID_20260820_221046_879.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "artist_id": "V01_Nisha_Kapoor",
+    "category": "video_editors",
+    "media_count": 7,
+    "media": [
+      {
+        "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-11391.mp4",
+        "name": "Video-11391.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-1382.mp4",
+        "name": "Video-1382.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-42290.mp4",
+        "name": "Video-42290.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-43513.mp4",
+        "name": "Video-43513.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-69962.mp4",
+        "name": "Video-69962.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-82861.mp4",
+        "name": "Video-82861.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V01_Nisha_Kapoor\\media\\Video-84802.mp4",
+        "name": "Video-84802.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "artist_id": "V02_Rehman_Ali",
+    "category": "video_editors",
+    "media_count": 7,
+    "media": [
+      {
+        "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-23970.mp4",
+        "name": "Video-23970.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-41797.mp4",
+        "name": "Video-41797.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-5523.mp4",
+        "name": "Video-5523.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-70182.mp4",
+        "name": "Video-70182.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-75516.mp4",
+        "name": "Video-75516.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-77734.mp4",
+        "name": "Video-77734.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V02_Rehman_Ali\\media\\Video-9403.mp4",
+        "name": "Video-9403.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "artist_id": "V03_Rahul_Gupta",
+    "category": "video_editors",
+    "media_count": 12,
+    "media": [
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-12136.mp4",
+        "name": "Video-12136.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-15915.mp4",
+        "name": "Video-15915.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-28319.mp4",
+        "name": "Video-28319.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-32406.mp4",
+        "name": "Video-32406.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-32465.mp4",
+        "name": "Video-32465.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-33770.mp4",
+        "name": "Video-33770.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-45937.mp4",
+        "name": "Video-45937.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-66106.mp4",
+        "name": "Video-66106.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-70591.mp4",
+        "name": "Video-70591.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-73044.mp4",
+        "name": "Video-73044.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-82620.mp4",
+        "name": "Video-82620.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\V03_Rahul_Gupta\\media\\Video-93517.mp4",
+        "name": "Video-93517.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "artist_id": "VO4_Shivam_media",
+    "category": "video_editors",
+    "media_count": 9,
+    "media": [
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\0df61083-dd4f-4133-923f-4d181237d13a_1000185779.jpg",
+        "name": "0df61083-dd4f-4133-923f-4d181237d13a_1000185779.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\1666cefa-0524-45b6-a064-20b461e1cb20_1000185783.jpg",
+        "name": "1666cefa-0524-45b6-a064-20b461e1cb20_1000185783.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\88816920-09ae-4f8a-be19-a53a38079314_1000074641.mp4",
+        "name": "88816920-09ae-4f8a-be19-a53a38079314_1000074641.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\9540acd8-653c-4df5-b65d-a43ef80d7eff_1000185780.jpg",
+        "name": "9540acd8-653c-4df5-b65d-a43ef80d7eff_1000185780.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\a03e48d1-2e2c-4495-a100-51cf10da6505_1000185790.jpg",
+        "name": "a03e48d1-2e2c-4495-a100-51cf10da6505_1000185790.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\c31b5529-8290-4f38-9802-24ff9e7ff38d_1000185789.jpg",
+        "name": "c31b5529-8290-4f38-9802-24ff9e7ff38d_1000185789.jpg",
+        "extension": ".jpg",
+        "type": "image"
+      },
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\d6eaed46-e96b-45d6-a93c-118258b35503_1000181677.mp4",
+        "name": "d6eaed46-e96b-45d6-a93c-118258b35503_1000181677.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\dabdcb72-81e8-4980-b4b2-47e883bed011_1000184725.mp4",
+        "name": "dabdcb72-81e8-4980-b4b2-47e883bed011_1000184725.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO4_Shivam_media\\Work\\e0d42ba4-a2ef-4f51-804c-ab55ee6335b2_1000167312.mp4",
+        "name": "e0d42ba4-a2ef-4f51-804c-ab55ee6335b2_1000167312.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "artist_id": "VO5_Roshan",
+    "category": "video_editors",
+    "media_count": 8,
+    "media": [
+      {
+        "file": "data\\video_editors\\VO5_Roshan\\media\\4320_Samsung_Event_Videography.mp4",
+        "name": "4320_Samsung_Event_Videography.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO5_Roshan\\media\\4321_Gym_Videography.mov",
+        "name": "4321_Gym_Videography.mov",
+        "extension": ".mov",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO5_Roshan\\media\\4322_Music_Video.mov",
+        "name": "4322_Music_Video.mov",
+        "extension": ".mov",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO5_Roshan\\media\\4323_Cafe_videography.mov",
+        "name": "4323_Cafe_videography.mov",
+        "extension": ".mov",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO5_Roshan\\media\\4331_EDITING_WORK.mp4",
+        "name": "4331_EDITING_WORK.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO5_Roshan\\media\\4332_Mini_Vlog_edit.mov",
+        "name": "4332_Mini_Vlog_edit.mov",
+        "extension": ".mov",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO5_Roshan\\media\\4345_BTS_MODI_JI.mp4",
+        "name": "4345_BTS_MODI_JI.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      },
+      {
+        "file": "data\\video_editors\\VO5_Roshan\\media\\_Music_Events.mp4",
+        "name": "_Music_Events.mp4",
+        "extension": ".mp4",
+        "type": "video"
+      }
+    ]
+  }
+]

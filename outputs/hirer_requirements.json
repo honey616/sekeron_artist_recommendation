@@ -1,0 +1,96 @@
+[
+  {
+    "brief_id": "01_cafe_music_whatsapp",
+    "source_file": "01_cafe_music_whatsapp.txt",
+    "category": "musicians",
+    "category_scores": {
+      "photographers": 0,
+      "musicians": 5,
+      "video_editors": 0
+    },
+    "brief_text": "Chat export: enquiry 081 Contact name: Rhea (number hidden) 18/08/26, 6:41 pm - Rhea: hey, do you have anyone for live music next friday? 18/08/26, 6:42 pm - Rhea: its for our cafe. evening time 18/08/26, 6:44 pm - Neha: Hi Rhea. Yes, what kind of music are you looking for? 18/08/26, 6:47 pm - Rhea: honestly nothing too loud 😅 people should still be able to talk 18/08/26, 6:48 pm - Rhea: Hindi/english both are fine. acoustic maybe? 18/08/26, 6:51 pm - Neha: Is it meant to be background music throughout, or a proper performance slot? 18/08/26, 6:54 pm - Rhea: mostly background. if they can do a slightly lively bit later thats nice but not compulsory 18/08/26, 6:55 pm - Rhea: 7 PM to 10 PM 18/08/26, 6:58 pm - Neha: What budget should we work with? 18/08/26, 7:03 pm - Rhea: trying to keep it around 7k. absolute max 9k. 18/08/26, 7:04 pm - Rhea: also pls dont send a band with a massive setup, we dont really have a stage 18/08/26, 7:06 pm - Neha: Do you have a PA/speakers at the café? 18/08/26, 7:09 pm - Rhea: checking this. we have something but no idea if its usable for live music",
+    "constraints": [
+      "location"
+    ],
+    "preferences": [
+      "acoustic"
+    ],
+    "assumptions": [],
+    "contradictions": [],
+    "unknowns": [
+      "performance duration"
+    ]
+  },
+  {
+    "brief_id": "02_skincare_photography_chat",
+    "source_file": "02_skincare_photography_chat.txt",
+    "category": "photographers",
+    "category_scores": {
+      "photographers": 1,
+      "musicians": 0,
+      "video_editors": 0
+    },
+    "brief_text": "11:08 Nidhi hi, looking for a product photographer next week for a small skincare launch 11:09 Nidhi clean/premium look but not hospital or super white if that makes sense 11:16 Support How many products are there? Is it product-only or with a model? 11:21 Nidhi 4 products. mostly bottles/jars by themselves 11:22 Nidhi maybe one hand shot. model is not locked yet so don’t want to promise that part 11:24 Support Do you have a studio, shot list or props ready? 11:30 Nidhi no studio. we have the products, logo and colour refs. basic props we can arrange but would prefer someone who can handle a simple setup themselves 11:33 Support How many final images do you need, and when? 11:39 Nidhi 12 finals roughly. website + insta, so square and vertical crops 11:40 Nidhi launch moved forward unfortunately. would need selects in 2 days 11:43 Nidhi budget about 18k with basic retouching. gurgaon is ideal but delhi can work 11:51 Support Understood. Are usage rights limited to your own website and social channels? 11:58 Nidhi I think yes but let me confirm with marketing",
+    "constraints": [
+      "product",
+      "vertical"
+    ],
+    "preferences": [
+      "clean"
+    ],
+    "assumptions": [],
+    "contradictions": [],
+    "unknowns": [
+      "shoot date/deadline"
+    ]
+  },
+  {
+    "brief_id": "03_vertical_video_email",
+    "source_file": "03_vertical_video_email.txt",
+    "category": "video_editors",
+    "category_scores": {
+      "photographers": 0,
+      "musicians": 0,
+      "video_editors": 2
+    },
+    "brief_text": "From: Manu K. <address removed> Sent: Wednesday 9:12 AM To: bookings@sekeron.example Subject: need reel editor by friday Hi, Bit of a last minute one. We had a food pop-up over the weekend and shot everything on phones. Need one good vertical reel from it, around 30 sec. There are about 70 clips in the folder (a lot are probably useless). Mostly prep in the kitchen, close shots of dishes, people coming in, and 3-4 customer reactions. We need the editor to go through it and find the story, not just put every clip in order. Would like it energetic but still clean. Not crazy transitions. Captions where anyone is speaking. First cut by Friday evening if possible. Budget 8-10k. We have a logo and the song that was playing at the event. I don’t know if we can legally use that song on Instagram so the editor may need to suggest something else. Thanks Manu ----- reply, 9:36 AM ----- Hi Manu — do you need more than one aspect ratio or a shorter cut as well? ----- reply, 10:02 AM ----- Only 9:16 for now. If the main reel works we might ask for a 15 sec cut later, but please don’t include that in this quote yet.",
+    "constraints": [
+      "event",
+      "location",
+      "social_media",
+      "vertical"
+    ],
+    "preferences": [
+      "clean",
+      "energetic"
+    ],
+    "assumptions": [],
+    "contradictions": [],
+    "unknowns": [
+      "editing deadline"
+    ]
+  },
+  {
+    "brief_id": "04_leadership_event_photos",
+    "source_file": "04_leadership_event_photos.txt",
+    "category": "photographers",
+    "category_scores": {
+      "photographers": 2,
+      "musicians": 0,
+      "video_editors": 0
+    },
+    "brief_text": "Phone enquiry notes / 19 Aug Ref H-117 Shalini from the people team called about a photographer for their leadership off-site on 4 Sept. Venue is not final, somewhere in South Delhi. Her first ask was: “please not the usual stiff conference photos”. She wants people talking, doing the exercises, reactions during the two sessions, lunch etc. Also one proper full-team photograph before people start leaving. Around 120 people (she said could be 110, could be 130). Likely 10am–3pm. She then asked whether the photographer could squeeze in quick headshots for the leadership team. Maybe 10–15 people. I told her this might need a separate setup/time, and she said candid event coverage is more important if both are not realistic. Needs 8–10 pictures the same evening for LinkedIn. Rest can come later that week. No fixed budget shared. Her words were “send me two sensible options, procurement will ask anyway”. We don’t know the room or whether flash is allowed yet.",
+    "constraints": [
+      "event",
+      "location"
+    ],
+    "preferences": [
+      "candid"
+    ],
+    "assumptions": [],
+    "contradictions": [],
+    "unknowns": [
+      "shoot date/deadline"
+    ]
+  }
+]

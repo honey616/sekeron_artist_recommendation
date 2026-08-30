@@ -1,0 +1,132 @@
+[
+  {
+    "brief_id": "01_cafe_music_whatsapp",
+    "category": "musicians",
+    "recommendations": [
+      {
+        "artist_id": "M01_Meera_Arjun",
+        "category": "musicians",
+        "score": 7,
+        "reasons": [
+          "category match",
+          "profile claims match: acoustic",
+          "media inspected (0 images, 4 videos)",
+          "profile claims available; media evidence limited"
+        ],
+        "evidence_status": "media_inspected"
+      },
+      {
+        "artist_id": "M04_KillRush",
+        "category": "musicians",
+        "score": 7,
+        "reasons": [
+          "category match",
+          "profile claims match: acoustic",
+          "media inspected (0 images, 5 videos)",
+          "profile claims available; media evidence limited"
+        ],
+        "evidence_status": "media_inspected"
+      }
+    ],
+    "recommendation_count": 2,
+    "note": "Ranking combines category fit, profile claims, and supplied media evidence. Unknown capabilities are not treated as demonstrated."
+  },
+  {
+    "brief_id": "02_skincare_photography_chat",
+    "category": "photographers",
+    "recommendations": [
+      {
+        "artist_id": "P02_Kabir_Mehta",
+        "category": "photographers",
+        "score": 9,
+        "reasons": [
+          "category match",
+          "profile claims match: product",
+          "media inspected (10 images, 0 videos)",
+          "square/near-square media observed",
+          "balanced lighting observed",
+          "profile claims available; media evidence limited"
+        ],
+        "evidence_status": "media_inspected"
+      },
+      {
+        "artist_id": "PO5_Frames",
+        "category": "photographers",
+        "score": 8,
+        "reasons": [
+          "category match",
+          "profile claims match: product",
+          "media inspected (8 images, 0 videos)",
+          "balanced lighting observed",
+          "profile claims available; media evidence limited"
+        ],
+        "evidence_status": "media_inspected"
+      }
+    ],
+    "recommendation_count": 2,
+    "note": "Ranking combines category fit, profile claims, and supplied media evidence. Unknown capabilities are not treated as demonstrated."
+  },
+  {
+    "brief_id": "03_vertical_video_email",
+    "category": "video_editors",
+    "recommendations": [
+      {
+        "artist_id": "V01_Nisha_Kapoor",
+        "category": "video_editors",
+        "score": 7,
+        "reasons": [
+          "category match",
+          "profile claims match: event",
+          "media inspected (0 images, 7 videos)",
+          "profile claims available; media evidence limited"
+        ],
+        "evidence_status": "media_inspected"
+      },
+      {
+        "artist_id": "V02_Rehman_Ali",
+        "category": "video_editors",
+        "score": 5,
+        "reasons": [
+          "category match",
+          "media inspected (0 images, 7 videos)",
+          "profile claims available; media evidence limited"
+        ],
+        "evidence_status": "media_inspected"
+      }
+    ],
+    "recommendation_count": 2,
+    "note": "Ranking combines category fit, profile claims, and supplied media evidence. Unknown capabilities are not treated as demonstrated."
+  },
+  {
+    "brief_id": "04_leadership_event_photos",
+    "category": "photographers",
+    "recommendations": [
+      {
+        "artist_id": "P01_Aanya_Rao",
+        "category": "photographers",
+        "score": 7,
+        "reasons": [
+          "category match",
+          "profile claims match: event",
+          "media inspected (9 images, 0 videos)",
+          "profile claims available; media evidence limited"
+        ],
+        "evidence_status": "media_inspected"
+      },
+      {
+        "artist_id": "PO4_Drift",
+        "category": "photographers",
+        "score": 7,
+        "reasons": [
+          "category match",
+          "profile claims match: event",
+          "media inspected (4 images, 0 videos)",
+          "profile claims available; media evidence limited"
+        ],
+        "evidence_status": "media_inspected"
+      }
+    ],
+    "recommendation_count": 2,
+    "note": "Ranking combines category fit, profile claims, and supplied media evidence. Unknown capabilities are not treated as demonstrated."
+  }
+]

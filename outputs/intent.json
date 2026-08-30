@@ -1,0 +1,100 @@
+[
+  {
+    "brief_id": "01_cafe_music_whatsapp",
+    "source_file": "01_cafe_music_whatsapp.txt",
+    "intent": "hire_musician",
+    "category": "musicians",
+    "category_scores": {
+      "photographers": 0,
+      "musicians": 5,
+      "video_editors": 0
+    },
+    "constraints": [
+      "location"
+    ],
+    "preferences": [
+      "acoustic"
+    ],
+    "assumptions": [],
+    "contradictions": [],
+    "unknowns": [
+      "performance duration"
+    ],
+    "summary": "Needs a musicians. Constraints: location. Preferences: acoustic. Needs clarification on: performance duration"
+  },
+  {
+    "brief_id": "02_skincare_photography_chat",
+    "source_file": "02_skincare_photography_chat.txt",
+    "intent": "hire_photographer",
+    "category": "photographers",
+    "category_scores": {
+      "photographers": 1,
+      "musicians": 0,
+      "video_editors": 0
+    },
+    "constraints": [
+      "product",
+      "vertical"
+    ],
+    "preferences": [
+      "clean"
+    ],
+    "assumptions": [],
+    "contradictions": [],
+    "unknowns": [
+      "shoot date/deadline"
+    ],
+    "summary": "Needs a photographers. Constraints: product, vertical. Preferences: clean. Needs clarification on: shoot date/deadline"
+  },
+  {
+    "brief_id": "03_vertical_video_email",
+    "source_file": "03_vertical_video_email.txt",
+    "intent": "hire_video_editor",
+    "category": "video_editors",
+    "category_scores": {
+      "photographers": 0,
+      "musicians": 0,
+      "video_editors": 2
+    },
+    "constraints": [
+      "event",
+      "location",
+      "social_media",
+      "vertical"
+    ],
+    "preferences": [
+      "clean",
+      "energetic"
+    ],
+    "assumptions": [],
+    "contradictions": [],
+    "unknowns": [
+      "editing deadline"
+    ],
+    "summary": "Needs a video editors. Constraints: event, location, social_media, vertical. Preferences: clean, energetic. Needs clarification on: editing deadline"
+  },
+  {
+    "brief_id": "04_leadership_event_photos",
+    "source_file": "04_leadership_event_photos.txt",
+    "intent": "hire_photographer",
+    "category": "photographers",
+    "category_scores": {
+      "photographers": 2,
+      "musicians": 0,
+      "video_editors": 0
+    },
+    "constraints": [
+      "event",
+      "location"
+    ],
+    "preferences": [
+      "candid"
+    ],
+    "assumptions": [],
+    "contradictions": [],
+    "unknowns": [
+      "shoot date/deadline"
+    ],
+    "summary": "Needs a photographers. Constraints: event, location. Preferences: candid. Needs clarification on: shoot date/deadline"
+  }
+]

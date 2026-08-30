@@ -1,0 +1,138 @@
+{
+  "artists": [
+    {
+      "artist_id": "P01_Aanya_Rao",
+      "category": "photographers",
+      "profile_file": "data\\photographers\\P01_Aanya_Rao\\profile.docx",
+      "profile_text": "P01 / Aanya Rao\nCategory: Photographer\n Location: Delhi / NCR\n Work preference: Travel available\nBio:\n Photographer working in events, cafés, workshops, team days and small business photography.\nPortfolio:\n Community literature evening\n Co-working team day\n Neighbourhood café content",
+      "media_dir": "data\\photographers\\P01_Aanya_Rao\\media"
+    },
+    {
+      "artist_id": "P02_Kabir_Mehta",
+      "category": "photographers",
+      "profile_file": "data\\photographers\\P02_Kabir_Mehta\\profile.docx",
+      "profile_text": "P02 / Kabir Mehta\nCategory: Photographer\n Location: Gurugram\n Work preference: Commercial projects\nBio:\n Photographer working in product, food, fashion and portrait photography.",
+      "media_dir": "data\\photographers\\P02_Kabir_Mehta\\media"
+    },
+    {
+      "artist_id": "P03_Leena_Thomas",
+      "category": "photographers",
+      "profile_file": "data\\photographers\\P03_Leena_Thomas\\profile.docx",
+      "profile_text": "P03 / Leena Thomas\nCategory: Photographer\n Location: Noida\n Work preference: Travel available\nBio:\n Photographer working in architecture, interiors, hospitality and travel photography.",
+      "media_dir": "data\\photographers\\P03_Leena_Thomas\\media"
+    },
+    {
+      "artist_id": "PO4_Drift",
+      "category": "photographers",
+      "profile_file": "data\\photographers\\PO4_Drift\\Drift_Artist_Profile.docx",
+      "profile_text": "V05 / Drift\nCategory: Photographer\nLocation: Ghaziabad, Uttar Pradesh\nWork preference: Freelance / Collaborations\nBio:\nPhotographer working in portrait, event, travel and nature photography.",
+      "media_dir": "data\\photographers\\PO4_Drift\\media"
+    },
+    {
+      "artist_id": "PO5_Frames",
+      "category": "photographers",
+      "profile_file": "data\\photographers\\PO5_Frames\\Frame_Artist_Profile.docx",
+      "profile_text": "P04 /Frames\nCategory: Photographer / Cinematographer\nLocation: Kolkata\nWork preference: Photography & Videography projects\nBio:\nPhotographer and cinematographer working in architecture, product, fashion, portrait and event photography.",
+      "media_dir": "data\\photographers\\PO5_Frames\\media"
+    },
+    {
+      "artist_id": "M01_Meera_Arjun",
+      "category": "musicians",
+      "profile_file": "data\\musicians\\M01_Meera_Arjun\\profile.docx",
+      "profile_text": "M01 — Meera & Arjun\nAcoustic duo | Delhi NCR\nCategory\nvocalist and Guitarist\nLocation\nDelhi NCR, India\nWork Preference-Onsite\nBio\nMeera & Arjun is an acoustic duo based in Delhi NCR.",
+      "media_dir": "data\\musicians\\M01_Meera_Arjun\\media"
+    },
+    {
+      "artist_id": "M02_Neon_Junction",
+      "category": "musicians",
+      "profile_file": "data\\musicians\\M02_Neon_Junction\\profile.docx",
+      "profile_text": "NEON JUNCTION\nArtist ID M02\nCategory\nElectronic Live Act & Vocals\nLocation\nDelhi NCR,\nWork Preference- Onsite\nBio\nNeon Junction is a 3-piece live electronic act based in Delhi NCR.",
+      "media_dir": "data\\musicians\\M02_Neon_Junction\\media"
+    },
+    {
+      "artist_id": "M03_Raghav_Sen",
+      "category": "musicians",
+      "profile_file": "data\\musicians\\M03_Raghav_Sen\\profile.docx",
+      "profile_text": "Raghav Sen (M03)\nCategory\nVocalist &  Guitarist\nLocation\nNoida / Delhi NCR, Uttar Pradesh, India\nWork Preference-Onsite\nBio\nRaghav Sen is a solo singer and acoustic guitarist based in Noida.",
+      "media_dir": "data\\musicians\\M03_Raghav_Sen\\media"
+    },
+    {
+      "artist_id": "M04_KillRush",
+      "category": "musicians",
+      "profile_file": "data\\musicians\\M04_KillRush\\profile.docx",
+      "profile_text": "M04_KillRush\nCategory\nVocals & Guitars\nLocation\nNoida / Delhi NCR, Uttar Pradesh, India\nWork Preference- Onsite\nBio\nKill Rush is a live acoustic band based in Noida / Delhi NCR",
+      "media_dir": "data\\musicians\\M04_KillRush\\media"
+    },
+    {
+      "artist_id": "M05_Lunar_Noise",
+      "category": "musicians",
+      "profile_file": "data\\musicians\\M05_Lunar_Noise\\profile.docx",
+      "profile_text": "M05_Lunar Noise\nArtist Name -Abhay Sharma\nCategory: Vocalist and guitarist\nLocation\nAgra, Uttar Pradesh, India\nWork Preference- Onsite\nBio\nLunar Noise is a live vocalist and practicing legal professional based in Agra, Uttar Pradesh.",
+      "media_dir": "data\\musicians\\M05_Lunar_Noise\\media"
+    },
+    {
+      "artist_id": "V01_Nisha_Kapoor",
+      "category": "video_editors",
+      "profile_file": "data\\video_editors\\V01_Nisha_Kapoor\\profile.docx",
+      "profile_text": "V01 / Nisha Kapoor\nCategory: Video Editor\n Location: Delhi NCR\n Work preference: Remote\nBio:\n Video editor creating short-form social videos, food videos, event recaps and creator content.\nPortfolio:\n NK_food_reel_v3.mp4\n NK_event_recap_cut.mp4",
+      "media_dir": "data\\video_editors\\V01_Nisha_Kapoor\\media"
+    },
+    {
+      "artist_id": "V02_Rehman_Ali",
+      "category": "video_editors",
+      "profile_file": "data\\video_editors\\V02_Rehman_Ali\\profile.docx",
+      "profile_text": "Category: Video Editor\n Location: Gurugram\n Work preference: Remote\nBio:\n Video editor working on interview-led films, explainers and company videos.\nPortfolio:\n OA_maker_profile_excerpt.mp4\n OA_workplace_explainer.mp4",
+      "media_dir": "data\\video_editors\\V02_Rehman_Ali\\media"
+    },
+    {
+      "artist_id": "V03_Rahul_Gupta",
+      "category": "video_editors",
+      "profile_file": "data\\video_editors\\V03_Rahul_Gupta\\profile.docx",
+      "profile_text": "V03 / Tara D'Souza\nCategory: Video Editor\nLocation: Mumbai\nWork preference: Remote\nBio:\nCinematic travel, wedding and hospitality films with music-led pacing.",
+      "media_dir": "data\\video_editors\\V03_Rahul_Gupta\\media"
+    },
+    {
+      "artist_id": "VO4_Shivam_media",
+      "category": "video_editors",
+      "profile_file": "data\\video_editors\\VO4_Shivam_media\\Shivam_Artist_Profile.docx",
+      "profile_text": "V04 / Shivam\nCategory: Visual Artist\nLocation: Delhi, India\nWork preference: Not specified\nBio:\nVisual artist working in portrait photography, cinematography, videography and video editing.\nPortfolio:\nNot provided in the profile.",
+      "media_dir": "data\\video_editors\\VO4_Shivam_media\\Work"
+    },
+    {
+      "artist_id": "VO5_Roshan",
+      "category": "video_editors",
+      "profile_file": "data\\video_editors\\VO5_Roshan\\Roshan_Artist_Profile.docx",
+      "profile_text": "V03 / Roshan\nCategory: Video Creator\n Location: Delhi NCR\n Work preference: Projects & Collaborations\nBio:\n Video creator working across cinematography, videography, video editing, sound design and direction.",
+      "media_dir": "data\\video_editors\\VO5_Roshan\\media"
+    }
+  ],
+  "hirer_briefs": [
+    {
+      "brief_id": "01_cafe_music_whatsapp",
+      "file": "data\\hirer_conversations\\01_cafe_music_whatsapp.txt",
+      "text": "Chat export: enquiry 081\nContact name: Rhea (number hidden)\n\n18/08/26, 6:41 pm - Rhea: hey, do you have anyone for live music next friday?\n18/08/26, 6:42 pm - Rhea: its for our cafe. evening time\n18/08/26, 6:44 pm - Neha: Hi Rhea. Yes, what kind of music are you looking for?\n18/08/26, 6:47 pm - Rhea: honestly nothing too loud 😅 people should still be able to talk\n18/08/26, 6:48 pm - Rhea: Hindi/english both are fine. acoustic maybe?\n18/08/26, 6:51 pm - Neha: Is it meant to be background music throughout, or a proper performance slot?\n18/08/26, 6:54 pm - Rhea: mostly background. if they can do a slightly lively bit later thats nice but not compulsory\n18/08/26, 6:55 pm - Rhea: 7 PM to 10 PM\n18/08/26, 6:58 pm - Neha: What budget should we work with?\n18/08/26, 7:03 pm - Rhea: trying to keep it around 7k. absolute max 9k.\n18/08/26, 7:04 pm - Rhea: also pls dont send a band with a massive setup, we dont really have a stage\n18/08/26, 7:06 pm - Neha: Do you have a PA/speakers at the café?\n18/08/26, 7:09 pm - Rhea: checking this. we have something but no idea if its usable for live music"
+    },
+    {
+      "brief_id": "02_skincare_photography_chat",
+      "file": "data\\hirer_conversations\\02_skincare_photography_chat.txt",
+      "text": "11:08  Nidhi\nhi, looking for a product photographer next week for a small skincare launch\n\n11:09  Nidhi\nclean/premium look but not hospital or super white if that makes sense\n\n11:16  Support\nHow many products are there? Is it product-only or with a model?\n\n11:21  Nidhi\n4 products. mostly bottles/jars by themselves\n\n11:22  Nidhi\nmaybe one hand shot. model is not locked yet so don’t want to promise that part\n\n11:24  Support\nDo you have a studio, shot list or props ready?\n\n11:30  Nidhi\nno studio. we have the products, logo and colour refs. basic props we can arrange but would prefer someone who can handle a simple setup themselves\n\n11:33  Support\nHow many final images do you need, and when?\n\n11:39  Nidhi\n12 finals roughly. website + insta, so square and vertical crops\n\n11:40  Nidhi\nlaunch moved forward unfortunately. would need selects in 2 days\n\n11:43  Nidhi\nbudget about 18k with basic retouching. gurgaon is ideal but delhi can work\n\n11:51  Support\nUnderstood. Are usage rights limited to your own website and social channels?\n\n11:58  Nidhi\nI think yes but let me confirm with marketing"
+    },
+    {
+      "brief_id": "03_vertical_video_email",
+      "file": "data\\hirer_conversations\\03_vertical_video_email.txt",
+      "text": "From: Manu K. <address removed>\nSent: Wednesday 9:12 AM\nTo: bookings@sekeron.example\nSubject: need reel editor by friday\n\nHi,\n\nBit of a last minute one. We had a food pop-up over the weekend and shot everything on phones. Need one good vertical reel from it, around 30 sec.\n\nThere are about 70 clips in the folder (a lot are probably useless). Mostly prep in the kitchen, close shots of dishes, people coming in, and 3-4 customer reactions. We need the editor to go through it and find the story, not just put every clip in order.\n\nWould like it energetic but still clean. Not crazy transitions. Captions where anyone is speaking. First cut by Friday evening if possible.\n\nBudget 8-10k.\n\nWe have a logo and the song that was playing at the event. I don’t know if we can legally use that song on Instagram so the editor may need to suggest something else.\n\nThanks\nManu\n\n----- reply, 9:36 AM -----\n\nHi Manu — do you need more than one aspect ratio or a shorter cut as well?\n\n----- reply, 10:02 AM -----\n\nOnly 9:16 for now. If the main reel works we might ask for a 15 sec cut later, but please don’t include that in this quote yet."
+    },
+    {
+      "brief_id": "04_leadership_event_photos",
+      "file": "data\\hirer_conversations\\04_leadership_event_photos.txt",
+      "text": "Phone enquiry notes / 19 Aug\nRef H-117\n\nShalini from the people team called about a photographer for their leadership off-site on 4 Sept. Venue is not final, somewhere in South Delhi.\n\nHer first ask was: “please not the usual stiff conference photos”. She wants people talking, doing the exercises, reactions during the two sessions, lunch etc. Also one proper full-team photograph before people start leaving.\n\nAround 120 people (she said could be 110, could be 130).\nLikely 10am–3pm.\n\nShe then asked whether the photographer could squeeze in quick headshots for the leadership team. Maybe 10–15 people. I told her this might need a separate setup/time, and she said candid event coverage is more important if both are not realistic.\n\nNeeds 8–10 pictures the same evening for LinkedIn. Rest can come later that week.\n\nNo fixed budget shared. Her words were “send me two sensible options, procurement will ask anyway”. We don’t know the room or whether flash is allowed yet."
+    }
+  ],
+  "follow_up": [
+    {
+      "update_id": "01_cafe_music_update",
+      "file": "data\\follow_up\\01_cafe_music_update.txt",
+      "text": "New messages on enquiry 081\nReceived after initial shortlist\n\n20/08/26, 12:14 pm - Rhea: sorry, change of plan on this one\n20/08/26, 12:14 pm - Rhea: management is making it our launch night now 🤦‍♀️ around 80 guests\n20/08/26, 12:15 pm - Rhea: so we actually need a proper 45 min headline set, not background for 3 hours\n20/08/26, 12:16 pm - Rhea: can go up to 15k\n20/08/26, 12:17 pm - Rhea: acoustic is still fine but it needs to feel like a performance/moment\n20/08/26, 12:19 pm - Rhea: we can clear a small area for them. speaker situation still pending, sorry"
+    }
+  ]
+}
